@@ -571,3 +571,4 @@ Observação: se alguém editar o artefato direto (fora deste build), `transform
 - **26/11 (qui):** não treinou ontem. Pediu peito, costas e braços em casa: PC com a progressão + rosca alternada ↔ tríceps testa. Ombro (desenvolvimento, elevação lateral) segue pendente desde 07/10.
 - **27/11 (sex):** não treinou ontem. Hoje faz o PC + braços em casa: comeu 9h30, treino às 11h, shake 11h50, almoço 13h15, sai às 14h.
 - **27/11:** treino feito (o relato vem depois). Pediu para aumentar o shake: **shake turbinado** = 450 ml de leite + 20 g de mel a mais (+152 kcal; ~807 kcal e 27 g P). Virou o padrão na ficha.
+- **30/11:** relato do PC + braços de 27/11: flexão 10×3 (passou da meta de 9) · serrote 18×3 · crucifixo 17×3 · curvada com pausa 10×3 (pouco) · rosca 13×3 · tríceps testa 14×3 ("pega pouco": trocado pelo francês unilateral sentado, 10×3 por braço). Expliquei a regra de peso vs reps e quando a academia vira necessária. O ombro segue pendente desde 07/10.

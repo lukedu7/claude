@@ -4,7 +4,7 @@
 > **Como usar:** leia esta ficha antes de orientar. Depois de cada relato (treino, comida, peso), atualize as seções 6 a 8 e faça commit e push.
 > O diário completo, com tudo o que foi dito, fica em `migracao_verao27_cld.md`.
 
-Última atualização: **27/11/2026**
+Última atualização: **30/11/2026**
 
 ---
 
@@ -144,8 +144,9 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
    - **Exceção:** se ele faz as mesmas reps mas **saiu do limite**, isso é progresso e não conta como travado.
    - **No nível mais baixo da escada** não existe destravar.
 7. **Unilaterais:** reps por lado, sempre começando pelo esquerdo.
-8. **Volta de pausa** (mais de 2 semanas parado): a 1ª sessão de cada bloco é leve (piso da faixa). Na 2ª sessão do bloco (**reentrada**), repete os últimos números reais, sem +1. A partir da 3ª, a progressão normal volta.
-9. **Critério para a academia** (ir quando valerem 2 destes):
+8. **Peso ou reps? (explicado em 30/11):** cada exercício tem uma faixa. Primeiro sobe **reps** (+1 por série) até o **topo da faixa nas 3 séries sem estar no limite**; aí **sobe o nível**. Em casa, subir de nível quase nunca é peso novo: é tempo mais lento, pausa, unilateral, mochila ou outra variação mais difícil. **A academia vira necessária quando o último nível seguro da escada ficar fácil.** Situação em 30/11: serrote 18/20 (faltam 2 treinos para o topo, depois remada invertida na mesa ou descida 4 s + pausa 2 s); curvada já pede carga (mochila de 12 kg ou academia); rosca 13/15; crucifixo 17/20.
+9. **Volta de pausa** (mais de 2 semanas parado): a 1ª sessão de cada bloco é leve (piso da faixa). Na 2ª sessão do bloco (**reentrada**), repete os últimos números reais, sem +1. A partir da 3ª, a progressão normal volta.
+10. **Critério para a academia** (ir quando valerem 2 destes):
    - uma semana com 5–6 sessões, sem dor nas articulações e com técnica sólida;
    - 3 ou mais exercícios fáceis no nível mais difícil seguro em casa;
    - 3 ou mais exercícios travados por 2 sessões, mesmo comendo e dormindo bem.
@@ -158,14 +159,14 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 ### Peito
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
-| **Flexão** | 0 mãos na mesa · 1 mãos no sofá · **2 no chão** · 3 chão + pausa 2 s embaixo · 4 pés na cadeira · 5 pés na cadeira, descida 3 s + pausa 2 s · 6 pés na cadeira + mochila 8 kg · 7 + mochila 12 kg (6–15) | 24/11: chão 9/9/9; a 3ª no limite nas 2 últimas, técnica certa | **chão 9/9/9** (repete: foi no limite) |
-| **Crucifixo no chão 5 kg** | **0 descida 3 s** · 1 + pausa 2 s embaixo · 2 "1 e ½" (12–20; nível 2: 10–15) | 24/11: 16/16/16, "de boa". Dorzinha na mão segurando o halter (ver a pegada) | **17/17/17** |
+| **Flexão** | 0 mãos na mesa · 1 mãos no sofá · **2 no chão** · 3 chão + pausa 2 s embaixo · 4 pés na cadeira · 5 pés na cadeira, descida 3 s + pausa 2 s · 6 pés na cadeira + mochila 8 kg · 7 + mochila 12 kg (6–15) | 27/11: chão **10/10/10** (meta era 9); no limite, "daria 11" (sobrou 1) | **chão 10/10/10** (repete; quando sair sem ser no limite, 11) |
+| **Crucifixo no chão 5 kg** | **0 descida 3 s** · 1 + pausa 2 s embaixo · 2 "1 e ½" (12–20; nível 2: 10–15) | 27/11: 17/17/17, "começando a sentir mais" | **18/18/18** |
 
 ### Costas
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
-| **Remada serrote 5 kg** (descida 3 s + 1 s no topo) | **0 serrote** (12–20) · 1 invertida na mesa, joelhos dobrados · 2 pernas estendidas · 3 pés na cadeira · 4 + pausa 2 s (6–15) | 24/11: 17/17/17, começou a pesar mas tranquilo | **18/18/18** |
-| **Remada curvada** (2 halteres de 5 kg; na escada, "mochila") | **0 mochila 8 kg/halteres, descida 3 s** · 1 + pausa 1 s · 2 mochila 12 kg · 3 + pausa (10–15) | 24/11: 15/15/15, "bem fácil" (bateu o topo da faixa) | **sobe de nível: + pausa 1 s no topo, 10/10/10** |
+| **Remada serrote 5 kg** (descida 3 s + 1 s no topo) | **0 serrote** (12–20) · 1 invertida na mesa, joelhos dobrados · 2 pernas estendidas · 3 pés na cadeira · 4 + pausa 2 s (6–15) | 27/11: 18/18/18 por braço, "sentindo cada vez mais" | **19/19/19** → com 20/20/20 sem limite, sobe de nível (ver o plano de progressão em casa) |
+| **Remada curvada** (2 halteres de 5 kg; na escada, "mochila") | **0 mochila 8 kg/halteres, descida 3 s** · 1 + pausa 1 s · 2 mochila 12 kg · 3 + pausa (10–15) | 27/11: nível 1 (+ pausa 1 s no topo) 10/10/10, "ainda acho pouco" (sobrou muito) | **14/14/14 no mesmo nível** (sem peso maior em casa). Com 15/15/15 fácil: mochila de 12 kg ou academia |
 | **Crucifixo inverso 3 kg** (posterior de ombro e costas altas) | **0 3 kg** · 1 3 kg descida 3 s + pausa (12–20) · 2 5 kg · 3 5 kg + pausa (8–15) | 01/10: 16/16 | **17/17** |
 
 ### Ombros
@@ -177,8 +178,8 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 ### Braços
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
-| **Rosca alternada 5 kg** | **0 5 kg** · 1 descida 3 s + pausa · 2 concentrada pausa 2 s · 3 + descida 3 s (10–15) | 24/11 (finalizador leve): 10/10, "bem tranquilo". Antes: 07/10 12/12 | **13/13/13** |
-| **Tríceps** | **0 testa no chão, 5 kg com as 2 mãos** (12–20) · 1 5 kg unilateral sentado · 2 unilateral descida 4 s (10–15) · 3 diamante no sofá · 4 diamante no chão (6–15) | 24/11 (finalizador leve): testa 12/12, "bem tranquilo". Antes: 07/10 13/13 | **testa 14/14/14** |
+| **Rosca alternada 5 kg** | **0 5 kg** · 1 descida 3 s + pausa · 2 concentrada pausa 2 s · 3 + descida 3 s (10–15) | 27/11: 13/13/13, "dá pra aumentar" | **14/14/14** → com 15/15/15, sobe para descida 3 s + pausa 1 s embaixo |
+| **Tríceps** | **0 testa no chão, 5 kg com as 2 mãos** (12–20) · 1 5 kg unilateral sentado · 2 unilateral descida 4 s (10–15) · 3 diamante no sofá · 4 diamante no chão (6–15) | 27/11: testa 14/14/14. Ele acha que "pega pouco" e não gosta → **testa aposentado** | **trocar para o nível 1: francês unilateral sentado com encosto, 5 kg, 10/10/10 por braço** |
 | **Rosca martelo 5 kg** (nova) | **0 5 kg** · 1 5 kg descida 3 s · 2 5 kg descida 3 s + pausa 1 s no topo · 3 cruzada (atravessando o peito), descida 3 s (10–15) | — (1ª vez) | **12/12** (na semana leve, 10/10) |
 | **Tríceps coice 5 kg** (novo) | **0 5 kg, mão e joelho apoiados no sofá** · 1 + pausa 1 s com o braço esticado · 2 + descida 3 s e pausa 1 s · 3 em pé inclinado, sem apoio, descida 3 s (10–15) | — (1ª vez) | **12/12** (na semana leve, 10/10) |
 
@@ -222,7 +223,7 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 | 24/11 | PC | **feito**: flexão 9/9/9 (a 3ª no limite) · serrote 17/17/17 · crucifixo 16/16/16 (dorzinha na mão) · curvada 15/15/15 (bem fácil). Pump no ombro e no braço. Finalizador de braço feito depois do shake: rosca 10/10 · tríceps testa 12/12, bem tranquilo |
 | 25/11 | — | não treinou. O OB da academia e o OB em casa ficaram guardados |
 | 26/11 | — | não treinou |
-| 27/11 | PC + braços em casa (treino às 11h, shake 11h50, almoço 13h15, sai 14h) | aguardando o relato. Metas, 3 séries: flexão 9 ↔ serrote 18 · crucifixo 17 ↔ curvada com pausa 1 s 10 · rosca alternada 13 ↔ tríceps testa 14 |
+| 27/11 | PC + braços em casa | **feito, "muito bom"**: flexão 10/10/10 (meta 9; no limite, daria 11) · serrote 18×3 · crucifixo 17×3 · curvada com pausa 10×3 (ainda pouco) · rosca 13×3 (dá pra aumentar) · tríceps testa 14×3 (pega pouco: trocado pelo francês unilateral) |
 
 ## 8. Peso e medidas
 
