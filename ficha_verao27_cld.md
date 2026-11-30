@@ -146,11 +146,7 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 7. **Unilaterais:** reps por lado, sempre começando pelo esquerdo.
 8. **Peso ou reps? (explicado em 30/11):** cada exercício tem uma faixa. Primeiro sobe **reps** (+1 por série) até o **topo da faixa nas 3 séries sem estar no limite**; aí **sobe o nível**. Em casa, subir de nível quase nunca é peso novo: é tempo mais lento, pausa, unilateral, mochila ou outra variação mais difícil. **A academia vira necessária quando o último nível seguro da escada ficar fácil.** Situação em 30/11: serrote 18/20 (faltam 2 treinos para o topo, depois remada invertida na mesa ou descida 4 s + pausa 2 s); curvada já pede carga (mochila de 12 kg ou academia); rosca 13/15; crucifixo 17/20.
 9. **Volta de pausa** (mais de 2 semanas parado): a 1ª sessão de cada bloco é leve (piso da faixa). Na 2ª sessão do bloco (**reentrada**), repete os últimos números reais, sem +1. A partir da 3ª, a progressão normal volta.
-10. **Critério para a academia** (ir quando valerem 2 destes):
-   - uma semana com 5–6 sessões, sem dor nas articulações e com técnica sólida;
-   - 3 ou mais exercícios fáceis no nível mais difícil seguro em casa;
-   - 3 ou mais exercícios travados por 2 sessões, mesmo comendo e dormindo bem.
-   - Leitura atual: perna e costas são os grupos que vão pedir academia primeiro.
+10. **Academia (decisão dele em 30/11):** a academia só vira meta **quando o nível mais difícil que dá pra fazer em casa ficar fácil.** Até lá, toda progressão é feita em casa: reps, depois nível (tempo, pausa, unilateral, mochila 8/12 kg). Ir à academia de vez em quando é opcional; o plano não depende dela.
 
 ## 6. Exercícios: escada, último registro e próxima meta
 
@@ -159,14 +155,14 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 ### Peito
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
-| **Flexão** | 0 mãos na mesa · 1 mãos no sofá · **2 no chão** · 3 chão + pausa 2 s embaixo · 4 pés na cadeira · 5 pés na cadeira, descida 3 s + pausa 2 s · 6 pés na cadeira + mochila 8 kg · 7 + mochila 12 kg (6–15) | 27/11: chão **10/10/10** (meta era 9); no limite, "daria 11" (sobrou 1) | **chão 10/10/10** (repete; quando sair sem ser no limite, 11) |
+| **Flexão** | 0 mãos na mesa · 1 mãos no sofá · **2 no chão** · 3 chão + pausa 2 s embaixo · 4 pés na cadeira · 5 pés na cadeira, descida 3 s + pausa 2 s · 6 pés na cadeira + mochila 8 kg · 7 + mochila 12 kg (6–15) | 27/11: chão **10/10/10** (meta era 9); no limite, "daria 11" (sobrou 1) | **chão 11/11/11** (ele mesmo pediu: "posso ir pro 11, sim") |
 | **Crucifixo no chão 5 kg** | **0 descida 3 s** · 1 + pausa 2 s embaixo · 2 "1 e ½" (12–20; nível 2: 10–15) | 27/11: 17/17/17, "começando a sentir mais" | **18/18/18** |
 
 ### Costas
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
 | **Remada serrote 5 kg** (descida 3 s + 1 s no topo) | **0 serrote** (12–20) · 1 invertida na mesa, joelhos dobrados · 2 pernas estendidas · 3 pés na cadeira · 4 + pausa 2 s (6–15) | 27/11: 18/18/18 por braço, "sentindo cada vez mais" | **19/19/19** → com 20/20/20 sem limite, sobe de nível (ver o plano de progressão em casa) |
-| **Remada curvada** (2 halteres de 5 kg; na escada, "mochila") | **0 mochila 8 kg/halteres, descida 3 s** · 1 + pausa 1 s · 2 mochila 12 kg · 3 + pausa (10–15) | 27/11: nível 1 (+ pausa 1 s no topo) 10/10/10, "ainda acho pouco" (sobrou muito) | **14/14/14 no mesmo nível** (sem peso maior em casa). Com 15/15/15 fácil: mochila de 12 kg ou academia |
+| **Remada curvada** (2 halteres de 5 kg; na escada, "mochila") | **0 mochila 8 kg/halteres, descida 3 s** · 1 + pausa 1 s · 2 mochila 12 kg · 3 + pausa (10–15) | 27/11: nível 1 (+ pausa 1 s no topo) 10/10/10, "ainda acho pouco" (sobrou muito) | **14/14/14 no mesmo nível**. Com 15/15/15 fácil: **mochila de 12 kg** (a academia só entra quando o último nível de casa ficar fácil) |
 | **Crucifixo inverso 3 kg** (posterior de ombro e costas altas) | **0 3 kg** · 1 3 kg descida 3 s + pausa (12–20) · 2 5 kg · 3 5 kg + pausa (8–15) | 01/10: 16/16 | **17/17** |
 
 ### Ombros
