@@ -23,7 +23,7 @@
 ## 2. Regras fixas dele
 
 - **Números exatos:** nada de faixas como "6–15". Ele avisa quando fica fácil ou difícil.
-- **Treino detalhado ao máximo (25/11):** passo a passo, com posição/postura, pegada, execução, respiração e erros comuns em cada exercício.
+- **Treino detalhado ao máximo (25/11):** passo a passo, com posição/postura, pegada, execução, respiração e erros comuns em cada exercício. **Na hora do treino (01/12): só a sequência enxuta**, linha por linha; a técnica fica para exercício novo ou quando ele pedir.
 - **Água com horário e quantidade**; se não estiver escrita, ele não toma.
 - **Domingo:** sem shake; creatina com água ou suco no almoço; horários livres; 2 doces e uma refeição fora do plano liberados.
 - **Jejum: fora do plano** desde 24/11/2026, a pedido dele ("não vamos mais contar o jejum aqui"). Não planejar, não perguntar e não ajustar treino ou comida por causa de jejum. (De 08/10 a 24/11 havia uma regra de jejum de 24h a cada 8 dias; o histórico está em `migracao_verao27_cld.md`.)
