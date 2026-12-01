@@ -4,7 +4,7 @@
 > **Como usar:** leia esta ficha antes de orientar. Depois de cada relato (treino, comida, peso), atualize as seções 6 a 8 e faça commit e push.
 > O diário completo, com tudo o que foi dito, fica em `migracao_verao27_cld.md`.
 
-Última atualização: **30/11/2026**
+Última atualização: **01/12/2026**
 
 ---
 
@@ -220,6 +220,7 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 | 25/11 | — | não treinou. O OB da academia e o OB em casa ficaram guardados |
 | 26/11 | — | não treinou |
 | 27/11 | PC + braços em casa | **feito, "muito bom"**: flexão 10/10/10 (meta 9; no limite, daria 11) · serrote 18×3 · crucifixo 17×3 · curvada com pausa 10×3 (ainda pouco) · rosca 13×3 (dá pra aumentar) · tríceps testa 14×3 (pega pouco: trocado pelo francês unilateral) |
+| 01/12 | PC + braços (+ elevação lateral) | aguardando o relato. **Bloco final** (4 séries no 1º exercício de cada grupo, sobrar 2): flexão 11×4 · serrote 19×4 · crucifixo 18×3 · curvada com pausa 14×3 · rosca 14×4 · tríceps francês unilateral 10×4 (novo) · elevação lateral 3 kg 15×3 (1º ombro desde 07/10) |
 
 ## 8. Peso e medidas
 
