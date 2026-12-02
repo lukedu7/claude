@@ -5,13 +5,15 @@ Repositório pessoal do Lucas. O projeto ativo é o **Projeto Verão 27**: bulk 
 ## Antes de orientar treino ou dieta
 1. **Leia `ficha_verao27_cld.md`.** É a fonte da verdade: perfil, regras fixas, dieta com quantidades, a fila de treinos, as regras de progressão, a escada, o último registro e a próxima meta de cada exercício, o histórico, o peso e as pendências.
 2. Se precisar de contexto antigo (o que ele disse, por quê), consulte `migracao_verao27_cld.md`, que é o diário cronológico.
-3. O app (artifact "Projeto Verão 27") foi **aposentado em 03/11/2026**. Não manter nem republicar; os dados antigos estão na pasta `verao27_cld/`.
+3. A técnica de cada exercício (posição, pegada, execução, respiração, erros) e as tabelas das sessões estão em `manual_treino_cld.pdf` (gerado por `manual_treino_cld.js`).
+4. O app (artifact "Projeto Verão 27") foi **aposentado em 03/11/2026**. Não manter nem republicar; os dados antigos estão na pasta `verao27_cld/`.
 
 ## Depois de cada relato (treino, comida, peso, medidas)
 - Atualize a ficha:
   - aplique as regras de progressão (seção 5) para a próxima meta de cada exercício (seção 6);
   - registre o treino no histórico (seção 7) e o peso (seção 8);
   - ajuste a agenda prevista da fila (seção 4) se ele faltar.
+- Se alguma meta mudou, atualize também o **manual em PDF**: edite `SESSOES` (e `ATUALIZADO`) em `manual_treino_cld.js`, rode `NODE_PATH=$(npm root -g) node manual_treino_cld.js` e mande o `manual_treino_cld.pdf` novo para ele.
 - Acrescente uma linha resumida no fim de `migracao_verao27_cld.md`.
 - Faça commit e push no branch de trabalho.
 

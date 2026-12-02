@@ -24,6 +24,7 @@
 
 - **Números exatos:** nada de faixas como "6–15". Ele avisa quando fica fácil ou difícil.
 - **Treino detalhado ao máximo (25/11):** passo a passo, com posição/postura, pegada, execução, respiração e erros comuns em cada exercício. **Na hora do treino (01/12): só a sequência enxuta**, linha por linha; a técnica fica para exercício novo ou quando ele pedir.
+- **Manual de treino em PDF (02/12):** `manual_treino_cld.pdf` tem a semana, a progressão, os aquecimentos, as tabelas de Superior A/B e Pernas A/B (resumo + sequência exata com reps e descansos) e a ficha técnica de cada exercício. É gerado por `manual_treino_cld.js`: **sempre que uma meta mudar**, atualizar `SESSOES` e `ATUALIZADO` no script, rodar `NODE_PATH=$(npm root -g) node manual_treino_cld.js` e mandar o PDF novo para ele.
 - **Água com horário e quantidade**; se não estiver escrita, ele não toma.
 - **Domingo:** sem shake; creatina com água ou suco no almoço; horários livres; 2 doces e uma refeição fora do plano liberados.
 - **Jejum: fora do plano** desde 24/11/2026, a pedido dele ("não vamos mais contar o jejum aqui"). Não planejar, não perguntar e não ajustar treino ou comida por causa de jejum. (De 08/10 a 24/11 havia uma regra de jejum de 24h a cada 8 dias; o histórico está em `migracao_verao27_cld.md`.)
@@ -242,3 +243,4 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 - [ ] A balança dele estragou (último peso relatado: ≈ 68 kg). Quando arrumar ou comprar outra, voltar a pesar ao acordar. Cintura: medir com fita.
 - [ ] Remedir peito e ombros com a fita dando a volta completa.
 - [x] Jejum retirado do plano (24/11).
+- [x] Manual de treino em PDF criado (02/12).
