@@ -60,37 +60,48 @@
   5. D5: +1 pão no café (+150).
 - **Suplementos:** só creatina, 5 g/dia, todo dia. Não usar hipercalórico, BCAA nem termogênico.
 
-## 4. Divisão de treino: fila de 12 sessões (aprovada em 03/11)
+## 4. Divisão de treino: superior/inferior alternado (aprovada em 02/12, começa em 07/12)
 
-Ele pediu **peito + costas 2,5×/semana, ombros + braços 2,5×, abdômen 2× e perna 1×**, montado como um personal faria.
+Ele quer crescer, prefere treinos mais longos e propôs alternar superior completo com pernas + abdômen. O foco é o tronco, por isso o superior vem 3× e a perna 2×.
 
-**A fila** (repete a cada 2 semanas, de segunda a sábado; domingo é descanso):
+| Semana | Seg | Ter | Qua | Qui | Sex | Sáb/Dom |
+|---|---|---|---|---|---|---|
+| **Ímpar** (07/12, 21/12…) | **Sup A** | Pernas A | **Sup B** | Pernas B | **Sup A** | livre |
+| **Par** (14/12, 28/12…) | **Sup B** | Pernas A | **Sup A** | Pernas B | **Sup B** | livre |
 
-| # | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sessão | **PC** | **OB** | **PE** | **PC** | **OB** | **PC** | **OB** | **PC** | **PE** | **OB** | **PC** | **OB** |
+- **Superior** = peito, costas, ombro e braço no mesmo treino (~60–70 min). **3×/semana**, com 48h entre um e outro.
+- **Pernas + abdômen** (~35–40 min): **2×/semana**, A (quadríceps) e B (posterior e glúteo), nos dias em que o superior descansa.
+- **Faltou um dia:** faz o treino que faltou no próximo dia livre e empurra a sequência. Nunca faz dois superiores seguidos.
+- Ele joga bola de vez em quando: se jogar de manhã num dia de pernas, a perna desse dia fica leve (só abdômen + panturrilha).
 
-- **Regra de ouro: a fila não pula.** Perdeu um dia ou caiu um domingo, o próximo treino é o próximo da fila. Nenhum treino se perde.
-- Nunca cai o mesmo bloco em dias seguidos, e PC/OB descansam pelo menos 48h entre si. Em 12 sessões ficam 5 PC, 5 OB e 2 PE, ou seja, 2,5 / 2,5 / 1 por semana.
-- **Abdômen 2×/semana:** a PE já tem abdômen; o segundo vai como **finalizador no último treino da semana** (normalmente sábado: prancha lateral 2 × 30 s/lado + abdominal supra 2 séries, ~8 min). Se o último treino da semana for a PE, o finalizador vai no treino anterior.
+**Superior A** (peito e costas na horizontal, braço principal)
+1. Flexão ↔ remada serrote: **4 voltas** (90 s depois do par)
+2. Crucifixo no chão ↔ remada curvada com pausa: 3 voltas (90 s)
+3. Elevação lateral 5 kg: 3 séries (90 s)
+4. Rosca alternada ↔ tríceps francês unilateral: **4 voltas** (60 s)
 
-**PC: peito + costas** (~35 min)
-1. Flexão ↔ remada serrote 5 kg (par: direto de um pro outro; 90 s depois do par)
-2. Crucifixo no chão 5 kg ↔ remada curvada com 2 halteres de 5 kg (par; 90 s)
+**Superior B** (ombro e variações)
+1. Desenvolvimento sentado 5 kg: **4 séries** (90 s)
+2. Flexão pausada (2 s embaixo) ↔ remada serrote pausada (2 s no topo): 3 voltas (90 s)
+3. Crucifixo inverso 3 kg: 3 séries (60 s)
+4. Elevação lateral 5 kg: 3 séries (90 s)
+5. Rosca martelo ↔ tríceps coice: 3 voltas (60 s)
 
-**OB: ombros + braços** (~40 min)
-1. Desenvolvimento sentado 5 kg (90 s)
-2. Elevação lateral (60 s)
-3. Crucifixo inverso 3 kg (posterior de ombro; 60 s)
-4. Rosca alternada ↔ tríceps testa (par; 60 s depois do par)
-5. **Rosca martelo ↔ tríceps coice** (par; 60 s), exercícios novos
+**Pernas A** (quadríceps)
+1. Búlgaro: 3 séries (30 s entre as pernas, 90 s entre as séries)
+2. Agachamento com calcanhar elevado: 3 (75 s)
+3. Panturrilha unilateral: 3 (60 s)
+4. Abdominal supra ↔ abdominal reverso: 3 voltas (60 s)
 
-**PE: pernas + abdômen** (~35 min)
-1. Búlgaro (30 s entre as pernas, 90 s entre as séries)
-2. Stiff unilateral (30 s / 75 s)
-3. Agachamento com calcanhar elevado (75 s)
-4. Panturrilha unilateral (60 s)
-5. Abdominal supra ↔ abdominal reverso (par; 60 s)
+**Pernas B** (posterior e glúteo)
+1. Stiff unilateral: 3 (30 s / 75 s)
+2. Elevação pélvica unilateral: 3 (20 s / 75 s)
+3. Afundo reverso: 3 (90 s)
+4. Prancha lateral (2 × por lado) ↔ abdominal reverso: 3 voltas (60 s)
+
+**Semana de transição:** ter 01/12 PC + braços ✅ · qua 02/12 pernas + abdômen (misto) · qui 03/12 PC + elevação lateral · sex 04/12 OB.
+
+(A fila PC/OB/PE de 03/11 a 01/12 ficou só como histórico.)
 
 **Fases recalibradas depois da pausa** (ficou de 08/10 a 12/11 sem treinar, ~5 semanas):
 
@@ -150,12 +161,14 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 |---|---|---|---|
 | **Flexão** | 0 mãos na mesa · 1 mãos no sofá · **2 no chão** · 3 chão + pausa 2 s embaixo · 4 pés na cadeira · 5 pés na cadeira, descida 3 s + pausa 2 s · 6 pés na cadeira + mochila 8 kg · 7 + mochila 12 kg (6–15) | 01/12: chão 11/11/11/**9** (a 4ª série caiu) | **chão 11/11/11/10** |
 | **Crucifixo no chão 5 kg** | **0 descida 3 s** · 1 + pausa 2 s embaixo · 2 "1 e ½" (12–20; nível 2: 10–15) | 01/12: 18/18/18, mais difícil, sem falha | **19/19/19** |
+| **Flexão pausada** (Sup B; 2 s parado embaixo, peito a 3 cm do chão) | variação própria, chão + pausa 2 s (6–15) | — (estreia em 09/12) | **8/8/8** (estimativa: a normal está em 11) |
 
 ### Costas
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
 | **Remada serrote 5 kg** (descida 3 s + 1 s no topo) | **0 serrote** (12–20) · 1 invertida na mesa, joelhos dobrados · 2 pernas estendidas · 3 pés na cadeira · 4 + pausa 2 s (6–15) | 01/12: 19×4 por braço, a última com esforço, sem falha | **20×4** (topo da faixa). Com 20×4 sem limite: sobe de nível |
 | **Remada curvada** (2 halteres de 5 kg; na escada, "mochila") | **0 mochila 8 kg/halteres, descida 3 s** · 1 + pausa 1 s · 2 mochila 12 kg · 3 + pausa (10–15) | 01/12: com pausa, 14/14/14 | **15/15/15** (topo). Depois: mochila de 12 kg |
+| **Remada serrote pausada** (Sup B; 2 s parado no topo) | variação própria, 5 kg (12–20) | — (estreia em 09/12) | **15/15/15** por braço (estimativa: a normal está em 19–20) |
 | **Crucifixo inverso 3 kg** (posterior de ombro e costas altas) | **0 3 kg** · 1 3 kg descida 3 s + pausa (12–20) · 2 5 kg · 3 5 kg + pausa (8–15) | 01/10: 16/16 | **17/17** |
 
 ### Ombros
