@@ -4,7 +4,7 @@
 > **Como usar:** leia esta ficha antes de orientar. Depois de cada relato (treino, comida, peso), atualize as seções 6 a 8 e faça commit e push.
 > O diário completo, com tudo o que foi dito, fica em `migracao_verao27_cld.md`.
 
-Última atualização: **01/12/2026**
+Última atualização: **02/12/2026**
 
 ---
 
@@ -27,6 +27,7 @@
 - **Água com horário e quantidade**; se não estiver escrita, ele não toma.
 - **Domingo:** sem shake; creatina com água ou suco no almoço; horários livres; 2 doces e uma refeição fora do plano liberados.
 - **Jejum: fora do plano** desde 24/11/2026, a pedido dele ("não vamos mais contar o jejum aqui"). Não planejar, não perguntar e não ajustar treino ou comida por causa de jejum. (De 08/10 a 24/11 havia uma regra de jejum de 24h a cada 8 dias; o histórico está em `migracao_verao27_cld.md`.)
+- **Shake: sempre forçar mais** (01/12). Ele gosta do shake cheio e pediu para aumentar sempre que der, "até o dia que eu falar que não aguento". A próxima subida é +1 banana (+90 kcal) ou +150 ml de leite.
 - **Pasta de amendoim:** a dele (DaColonia crocante, vegana) ele acha ruim e só usa no shake. Na próxima compra, **integral lisa, 100% amendoim**.
 - **Castanha-do-pará:** no máximo 3 por dia (selênio).
 - **Café/cafeína:** até 17h30.
@@ -39,7 +40,7 @@
 | Hora (dia em casa) | Refeição | Quantidades | ≈ |
 |---|---|---|---|
 | 08h20 | **Café** | 2 pães franceses + 2 ovos mexidos (semana B: 1 xícara rasa de flocão em cuscuz + 2 ovos) | 446 kcal · 21 g P |
-| logo após o treino (~10h45) | **Shake turbinado** (desde 27/11, a pedido dele) | **450 ml** de leite integral + 50 g de aveia + 1 banana + 20 g de pasta de amendoim + 16 g de açúcar + **20 g de mel (1 colher de sopa)** + **5 g de creatina** | 807 kcal · 27 g P |
+| logo após o treino (~10h45) | **Shake turbinado v2** (desde 02/12) | **450 ml** de leite integral + **65 g de aveia** + 1 banana + **30 g de pasta de amendoim** + 16 g de açúcar + 20 g de mel + **5 g de creatina** | ≈ 925 kcal · 31 g P |
 | 13h00 | **Almoço** | 250 g de arroz (≈10 colheres de sopa cheias) + 1 concha de feijão + 100 g de proteína (1 filé do tamanho da palma) + 1 xícara de legumes + salada + 1 colher (chá) de azeite | 727 kcal · 46 g P |
 | 16h30 | **Lanche** | 2 pães franceses + 1 colher (sopa) de mel (= 5 fatias de pão de forma + mel) | 362 kcal · 8 g P |
 | 19h30 | **Jantar** | 2 pegadores de macarrão (ou 250 g de arroz) + 100 g de proteína + molho/legumes | 580 kcal · 44 g P |
@@ -52,7 +53,7 @@
   - **Shake:** chocolate (2 colheres de sopa de Nescau no lugar do açúcar), morango, maçã com canela, capuccino, ou mingau.
 - **Fora de casa (pedidos que funcionam):** prato feito com proteína · shawarma · x-frango · 4 esfihas de carne · 3 fatias de pizza. Lanche portátil: bisnaguinha, banana, Toddynho, atum abre-fácil, amendoim.
 - **Ajuste de calorias** (se o peso não subir 0,2–0,4 kg/semana), um degrau por vez:
-  1. D1: +10 g de pasta de amendoim e +15 g de aveia no shake (+118 kcal);
+  1. D1: +10 g de pasta de amendoim e +15 g de aveia no shake (+118 kcal). **Aplicado em 02/12**;
   2. D2: +150 ml de leite no shake (+90). **Já aplicado em 27/11, junto com +20 g de mel**;
   3. D3: +25 g de aveia na ceia (+99);
   4. D4: +10 g de azeite no almoço (+88);
@@ -155,27 +156,27 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 ### Peito
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
-| **Flexão** | 0 mãos na mesa · 1 mãos no sofá · **2 no chão** · 3 chão + pausa 2 s embaixo · 4 pés na cadeira · 5 pés na cadeira, descida 3 s + pausa 2 s · 6 pés na cadeira + mochila 8 kg · 7 + mochila 12 kg (6–15) | 27/11: chão **10/10/10** (meta era 9); no limite, "daria 11" (sobrou 1) | **chão 11/11/11** (ele mesmo pediu: "posso ir pro 11, sim") |
-| **Crucifixo no chão 5 kg** | **0 descida 3 s** · 1 + pausa 2 s embaixo · 2 "1 e ½" (12–20; nível 2: 10–15) | 27/11: 17/17/17, "começando a sentir mais" | **18/18/18** |
+| **Flexão** | 0 mãos na mesa · 1 mãos no sofá · **2 no chão** · 3 chão + pausa 2 s embaixo · 4 pés na cadeira · 5 pés na cadeira, descida 3 s + pausa 2 s · 6 pés na cadeira + mochila 8 kg · 7 + mochila 12 kg (6–15) | 01/12: chão 11/11/11/**9** (a 4ª série caiu) | **chão 11/11/11/10** |
+| **Crucifixo no chão 5 kg** | **0 descida 3 s** · 1 + pausa 2 s embaixo · 2 "1 e ½" (12–20; nível 2: 10–15) | 01/12: 18/18/18, mais difícil, sem falha | **19/19/19** |
 
 ### Costas
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
-| **Remada serrote 5 kg** (descida 3 s + 1 s no topo) | **0 serrote** (12–20) · 1 invertida na mesa, joelhos dobrados · 2 pernas estendidas · 3 pés na cadeira · 4 + pausa 2 s (6–15) | 27/11: 18/18/18 por braço, "sentindo cada vez mais" | **19/19/19** → com 20/20/20 sem limite, sobe de nível (ver o plano de progressão em casa) |
-| **Remada curvada** (2 halteres de 5 kg; na escada, "mochila") | **0 mochila 8 kg/halteres, descida 3 s** · 1 + pausa 1 s · 2 mochila 12 kg · 3 + pausa (10–15) | 27/11: nível 1 (+ pausa 1 s no topo) 10/10/10, "ainda acho pouco" (sobrou muito) | **14/14/14 no mesmo nível**. Com 15/15/15 fácil: **mochila de 12 kg** (a academia só entra quando o último nível de casa ficar fácil) |
+| **Remada serrote 5 kg** (descida 3 s + 1 s no topo) | **0 serrote** (12–20) · 1 invertida na mesa, joelhos dobrados · 2 pernas estendidas · 3 pés na cadeira · 4 + pausa 2 s (6–15) | 01/12: 19×4 por braço, a última com esforço, sem falha | **20×4** (topo da faixa). Com 20×4 sem limite: sobe de nível |
+| **Remada curvada** (2 halteres de 5 kg; na escada, "mochila") | **0 mochila 8 kg/halteres, descida 3 s** · 1 + pausa 1 s · 2 mochila 12 kg · 3 + pausa (10–15) | 01/12: com pausa, 14/14/14 | **15/15/15** (topo). Depois: mochila de 12 kg |
 | **Crucifixo inverso 3 kg** (posterior de ombro e costas altas) | **0 3 kg** · 1 3 kg descida 3 s + pausa (12–20) · 2 5 kg · 3 5 kg + pausa (8–15) | 01/10: 16/16 | **17/17** |
 
 ### Ombros
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
 | **Desenvolvimento sentado 5 kg** (entrou no lugar do pike, que ele não conseguia fazer certo) | **0 5 kg descida 3 s** · 1 + pausa 1 s embaixo · 2 Arnold · 3 Arnold + pausa (8–15) | 07/10: 12/12, **no limite** | **12/12** |
-| **Elevação lateral** | **0 3 kg** · 1 3 kg descida 3 s + pausa (15–20) · 2 5 kg · 3 5 kg descida 3 s · 4 + pausa · 5 unilateral inclinado (8–15) | 07/10: 15/14, **no limite** | **15/15** (o piso é 15) |
+| **Elevação lateral** | **0 3 kg** · 1 3 kg descida 3 s + pausa (15–20) · 2 5 kg · 3 5 kg descida 3 s · 4 + pausa · 5 unilateral inclinado (8–15) | 01/12: feita **com 5 kg** (nível 2, não 3 kg): 15 (muito forçado) / 8 / 7, com 60 s de descanso | **5 kg, 10/10/10, com 90 s de descanso** |
 
 ### Braços
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
-| **Rosca alternada 5 kg** | **0 5 kg** · 1 descida 3 s + pausa · 2 concentrada pausa 2 s · 3 + descida 3 s (10–15) | 27/11: 13/13/13, "dá pra aumentar" | **14/14/14** → com 15/15/15, sobe para descida 3 s + pausa 1 s embaixo |
-| **Tríceps** | **0 testa no chão, 5 kg com as 2 mãos** (12–20) · 1 5 kg unilateral sentado · 2 unilateral descida 4 s (10–15) · 3 diamante no sofá · 4 diamante no chão (6–15) | 27/11: testa 14/14/14. Ele acha que "pega pouco" e não gosta → **testa aposentado** | **trocar para o nível 1: francês unilateral sentado com encosto, 5 kg, 10/10/10 por braço** |
+| **Rosca alternada 5 kg** | **0 5 kg** · 1 descida 3 s + pausa · 2 concentrada pausa 2 s · 3 + descida 3 s (10–15) | 01/12: 14×4, a última mais difícil, sem falha | **15×4** (topo). Depois: descida 3 s + pausa 1 s embaixo |
+| **Tríceps** | **0 testa no chão, 5 kg com as 2 mãos** (12–20) · 1 5 kg unilateral sentado · 2 unilateral descida 4 s (10–15) · 3 diamante no sofá · 4 diamante no chão (6–15) | 01/12 (estreia, nível 1: francês unilateral sentado 5 kg): dir. 10/10/9/8 · esq. 10/10/10/9 | **francês unilateral 10×4 por braço** (repete até fechar) |
 | **Rosca martelo 5 kg** (nova) | **0 5 kg** · 1 5 kg descida 3 s · 2 5 kg descida 3 s + pausa 1 s no topo · 3 cruzada (atravessando o peito), descida 3 s (10–15) | — (1ª vez) | **12/12** (na semana leve, 10/10) |
 | **Tríceps coice 5 kg** (novo) | **0 5 kg, mão e joelho apoiados no sofá** · 1 + pausa 1 s com o braço esticado · 2 + descida 3 s e pausa 1 s · 3 em pé inclinado, sem apoio, descida 3 s (10–15) | — (1ª vez) | **12/12** (na semana leve, 10/10) |
 
@@ -220,7 +221,7 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 | 25/11 | — | não treinou. O OB da academia e o OB em casa ficaram guardados |
 | 26/11 | — | não treinou |
 | 27/11 | PC + braços em casa | **feito, "muito bom"**: flexão 10/10/10 (meta 9; no limite, daria 11) · serrote 18×3 · crucifixo 17×3 · curvada com pausa 10×3 (ainda pouco) · rosca 13×3 (dá pra aumentar) · tríceps testa 14×3 (pega pouco: trocado pelo francês unilateral) |
-| 01/12 | PC + braços (+ elevação lateral) | aguardando o relato. **Bloco final** (4 séries no 1º exercício de cada grupo, sobrar 2): flexão 11×4 · serrote 19×4 · crucifixo 18×3 · curvada com pausa 14×3 · rosca 14×4 · tríceps francês unilateral 10×4 (novo) · elevação lateral 3 kg 15×3 (1º ombro desde 07/10) |
+| 01/12 | PC + braços (+ elevação lateral) | **feito**: flexão 11/11/11/9 · serrote 19×4 · crucifixo 18×3 · curvada 14×3 · rosca 14×4 · francês unilateral dir. 10/10/9/8, esq. 10/10/10/9 · elevação lateral **5 kg** 15/8/7. Shake turbinado: ele gostou |
 
 ## 8. Peso e medidas
 
