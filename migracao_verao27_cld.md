@@ -587,3 +587,4 @@ Observação: se alguém editar o artefato direto (fora deste build), `transform
 - **02/12:** pediu um abdominal extra ainda hoje. Passei 2 voltas de prancha lateral 30 s por lado (oblíquos, que não entraram hoje e não treinam desde 30/09). Incluído na sessão 8.1 do PDF.
 - **02/12:** prancha lateral extra 2 × 30 s por lado, sobrou ~3 s. Conta como limite (regra nova: em tempo, sobrar 3 s ou menos = limite) → repete 30 s no próximo Pernas B. Meta do PDF não muda.
 - **02/12:** shake às 12h10. Resto do dia: água 300 ml 13h · almoço 14h · água 400 ml 15h30 · lanche 17h · água 400 ml 18h30 · jantar 20h · água 300 ml 21h · ceia 22h. Sem flexão diária (amanhã é PC).
+- **02/12:** reunião às 14h → almoço 14h30. Dia reajustado: água 300 ml 13h · almoço 14h30 · água 400 ml 16h · lanche 17h30 · água 400 ml 19h · jantar 20h30 · água 300 ml 21h30 · ceia 22h30.
