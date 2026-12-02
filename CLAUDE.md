@@ -13,7 +13,7 @@ Repositório pessoal do Lucas. O projeto ativo é o **Projeto Verão 27**: bulk 
   - aplique as regras de progressão (seção 5) para a próxima meta de cada exercício (seção 6);
   - registre o treino no histórico (seção 7) e o peso (seção 8);
   - ajuste a agenda prevista da fila (seção 4) se ele faltar.
-- Se alguma meta mudou, atualize também o **manual em PDF**: edite `SESSOES` (e `ATUALIZADO`) em `manual_treino_cld.js`, rode `NODE_PATH=$(npm root -g) node manual_treino_cld.js` e mande o `manual_treino_cld.pdf` novo para ele.
+- **O manual em PDF tem que estar sempre igual ao que eu passo (pedido dele em 02/12).** Qualquer mudança de treino (séries, reps, peso, descanso, bloco, ordem, exercício que entra ou sai, sessão avulsa ou semana de transição) vai para o documento, antes ou logo depois de passar para ele, sem exceção: edite `SESSOES`/`TRANSICAO` e `ATUALIZADO` em `manual_treino_cld.js`, rode `NODE_PATH=$(npm root -g) node manual_treino_cld.js` e mande o `manual_treino_cld.pdf` novo para ele.
 - Acrescente uma linha resumida no fim de `migracao_verao27_cld.md`.
 - Faça commit e push no branch de trabalho.
 

@@ -188,6 +188,38 @@ const SESSOES = [
   ] },
 ];
 
+// ---------- semana de transição (temporária: sai do manual quando acabar) ----------
+const TRANSICAO = { titulo: 'Semana de transição (02/12 a 04/12)', nota: 'Semana de transição (02/12 a 04/12), só esta semana. A divisão nova (seção 1) começa na segunda 07/12 com o Superior A.', sessoes: [
+  { id: 'tr1', nome: 'qua 02/12 · Pernas + abdômen (misto)', dur: '~35 min', aq: 'pernas', blocos: [
+    { voltas: 3, descanso: '90 s', final: '2 min', itens: [ { ex: 'bulgaro', reps: 10, lados: true, entreLados: '30 s' } ] },
+    { voltas: 3, descanso: '75 s', final: '90 s', itens: [ { ex: 'stiff', reps: 12, carga: '5 kg', lados: true, entreLados: '30 s' } ] },
+    { voltas: 3, descanso: '75 s', final: '90 s', itens: [ { ex: 'agach_calc', reps: 15, carga: '5 kg' } ] },
+    { voltas: 3, descanso: '60 s', final: '90 s', itens: [ { ex: 'panturrilha', reps: 10, carga: '5 kg', lados: true, entreLados: '—' } ] },
+    { voltas: 3, descanso: '60 s', final: 'fim → shake', itens: [
+      { ex: 'abd_supra', reps: 16, carga: '5 kg' },
+      { ex: 'abd_reverso', reps: 10 } ] },
+  ] },
+  { id: 'tr2', nome: 'qui 03/12 · Peito e costas + elevação lateral', dur: '~45 min', aq: 'superior', blocos: [
+    { voltas: 4, descanso: '90 s', final: '2 min', itens: [
+      { ex: 'flexao', reps: [11, 11, 11, 10] },
+      { ex: 'serrote', reps: 20, carga: '5 kg', lados: true, entreLados: '—' } ] },
+    { voltas: 3, descanso: '90 s', final: '2 min', itens: [
+      { ex: 'crucifixo', reps: 19, carga: '5 kg' },
+      { ex: 'curvada', reps: 15, carga: '2 × 5 kg' } ] },
+    { voltas: 3, descanso: '90 s', final: 'fim → shake', itens: [ { ex: 'elev_lateral', reps: 10, carga: '5 kg' } ] },
+  ] },
+  { id: 'tr3', nome: 'sex 04/12 · Ombro e braços', dur: '~50 min', aq: 'superior', blocos: [
+    { voltas: 4, descanso: '90 s', final: '2 min', itens: [ { ex: 'desenvolvimento', reps: 10, carga: '5 kg' } ] },
+    { voltas: 3, descanso: '60 s', final: '90 s', itens: [ { ex: 'cruc_inverso', reps: 15, carga: '3 kg' } ] },
+    { voltas: 4, descanso: '60 s', final: '90 s', itens: [
+      { ex: 'rosca_alt', reps: '15 cada braço', carga: '5 kg' },
+      { ex: 'frances', reps: 10, carga: '5 kg', lados: true, entreLados: '—' } ] },
+    { voltas: 3, descanso: '60 s', final: 'fim → shake', itens: [
+      { ex: 'rosca_martelo', reps: '12 cada braço', carga: '5 kg' },
+      { ex: 'coice', reps: 12, carga: '5 kg', lados: true, entreLados: '—' } ] },
+  ] },
+] };
+
 const AQ = {
   superior: '30 polichinelos · 10 círculos de braço para a frente e 10 para trás · 10 flexões com as mãos na mesa · 5 remadas leves com cada braço',
   pernas: '30 polichinelos · 10 agachamentos sem peso · 10 balanços de perna para cada lado · 5 búlgaros por perna com a mão na parede',
@@ -236,7 +268,13 @@ function resumo(S) {
 
 const tabela = (head, rows, cls) => `<table class="${cls || ''}"><thead><tr>${head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 
-const usados = []; SESSOES.forEach(S => S.blocos.forEach(B => B.itens.forEach(it => { if (!usados.includes(it.ex)) usados.push(it.ex); })));
+const blocoSessao = (S, titulo) => `<div class="sessao"><h2>${titulo}</h2>
+<h3>Resumo</h3>${tabela(['Exercício', 'Séries × repetições', 'Descanso'], resumo(S))}
+<h3>Sequência exata</h3>${tabela(['#', 'Exercício', 'Reps', 'Depois'], sequencia(S), 'seq')}</div>`;
+const temTransicao = TRANSICAO && TRANSICAO.sessoes.length > 0;
+const nFichas = 4 + SESSOES.length + (temTransicao ? 1 : 0);
+
+const usados = []; [...SESSOES, ...(temTransicao ? TRANSICAO.sessoes : [])].forEach(S => S.blocos.forEach(B => B.itens.forEach(it => { if (!usados.includes(it.ex)) usados.push(it.ex); })));
 
 const html = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Manual de Treino · Verão 27</title>
 <style>
@@ -291,11 +329,12 @@ ${tabela(['Semana', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb/Dom'], [
 <ul><li><span class="k">Superior:</span> ${esc(AQ.superior)} · 1 min de descanso.</li>
 <li><span class="k">Pernas:</span> ${esc(AQ.pernas)} · 1 min de descanso.</li></ul>
 
-${SESSOES.map((S, i) => `<div class="sessao"><h2>${4 + i}. ${esc(S.nome)} (${esc(S.dur)})</h2>
-<h3>Resumo</h3>${tabela(['Exercício', 'Séries × repetições', 'Descanso'], resumo(S))}
-<h3>Sequência exata</h3>${tabela(['#', 'Exercício', 'Reps', 'Depois'], sequencia(S), 'seq')}</div>`).join('')}
+${SESSOES.map((S, i) => blocoSessao(S, `${4 + i}. ${esc(S.nome)} (${esc(S.dur)})`)).join('')}
 
-<div class="sessao"><h2>${4 + SESSOES.length}. Como fazer cada exercício</h2>
+${temTransicao ? TRANSICAO.sessoes.map((S, i) => blocoSessao(S, `${4 + SESSOES.length}.${i + 1} Transição · ${esc(S.nome)} (${esc(S.dur)})`)
+  .replace('</h2>', `</h2><div class="nota">${esc(TRANSICAO.nota)}</div>`)).join('') : ''}
+
+<div class="sessao"><h2>${nFichas}. Como fazer cada exercício</h2>
 <div class="nota">Cada ficha: posição · pegada · execução · respiração · erros comuns · onde sente.</div>
 ${usados.map(k => { const e = EX[k]; return `<div class="card"><h3>${esc(e.nome)}</h3>
 <p><span class="k">Posição:</span> ${esc(e.posicao)}</p>
