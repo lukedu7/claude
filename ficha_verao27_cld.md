@@ -4,7 +4,7 @@
 > **Como usar:** leia esta ficha antes de orientar. Depois de cada relato (treino, comida, peso), atualize as seções 6 a 8 e faça commit e push.
 > O diário completo, com tudo o que foi dito, fica em `migracao_verao27_cld.md`.
 
-Última atualização: **02/12/2026**
+Última atualização: **02/12/2026, semana ter–sex**
 
 ---
 
@@ -105,24 +105,14 @@ Com 2,5×/semana o volume semanal já é alto, por isso cada sessão fica enxuta
 
 **Sessão leve** (retorno ou cansaço acumulado): mesmo nível, **metade das séries** (arredonda pra cima), reps no **piso da faixa**. Ela não serve de referência para a progressão.
 
-**Agenda prevista** (atualizar se ele faltar). Na prática ele prioriza PC; o coach garante que OB e PE não fiquem esquecidos:
+**Agenda prevista** (semana de 30/11; ele avisou que vai treinar ter, qua, qui e sex):
 
 | Data | Sessão | Obs. |
 |---|---|---|
-| sex 13/11 | ✅ PC | leve |
-| ter 17/11 | ✅ PC | reentrada |
-| qua 18 e qui 19/11 | — | não treinou (OB e PE ficaram pendentes) |
-| sex 20/11 | **PC** (pedido dele: "treinei terça, quero de novo sexta") | progressão normal, + finalizador opcional de braço (rosca ↔ tríceps, leve) |
-| sáb 21/11 | **OB** | leve (1ª de ombro e braço na volta) |
-| seg 23/11 | **PE** | leve (perna parada desde 02/10) |
-| ter 24/11 | ✅ PC | + finalizador leve de braço |
-| qua 25/11 | — | não treinou (nem academia nem o OB em casa) |
-| qui 26/11 | — | não treinou |
-| sex 27/11 | **PC + braços** (pedido dele; o mesmo de 26/11) | flexão 9 · serrote 18 · crucifixo 17 · curvada com pausa 10 · rosca 13 ↔ tríceps testa 14 (3 séries) |
-| qui 26/11 | PE | leve (perna parada desde 02/10) |
-| sex 27/11 | PC | |
-| sáb 28/11 | OB + abdômen | |
-| seg 30/11 | PC | Bloco final a partir daqui |
+| ter 01/12 | ✅ PC + braços + elevação lateral | Bloco final |
+| qua 02/12 | **PE + abdômen** | reentrada de perna (joga bola e anda: perna não está destreinada) |
+| qui 03/12 | **OB** (ombros + braços) | desenvolvimento · elevação lateral 5 kg · crucifixo inverso · rosca martelo ↔ coice |
+| sex 04/12 | **PC** | peito + costas (sem braço direto: o braço já entrou na ter e na qui) |
 
 **Flexão diária (combinado em 22/11):** nos dias **sem PC** e que **não sejam véspera de PC**: **2 séries de 5 flexões no chão**, descendo em 2 s, com 1 min entre as séries, a qualquer hora. Fica bem longe da falha (é treino de técnica e de volume leve). Quando a meta de flexão do PC chegar a 12, passa para 2 × 6.
 
@@ -222,16 +212,18 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 | 26/11 | — | não treinou |
 | 27/11 | PC + braços em casa | **feito, "muito bom"**: flexão 10/10/10 (meta 9; no limite, daria 11) · serrote 18×3 · crucifixo 17×3 · curvada com pausa 10×3 (ainda pouco) · rosca 13×3 (dá pra aumentar) · tríceps testa 14×3 (pega pouco: trocado pelo francês unilateral) |
 | 01/12 | PC + braços (+ elevação lateral) | **feito**: flexão 11/11/11/9 · serrote 19×4 · crucifixo 18×3 · curvada 14×3 · rosca 14×4 · francês unilateral dir. 10/10/9/8, esq. 10/10/10/9 · elevação lateral **5 kg** 15/8/7. Shake turbinado: ele gostou |
+| 02/12 | PE + abdômen (reentrada de perna; perna sem treino desde 02/10) | aguardando o relato. Metas, 3 séries: búlgaro 10 · stiff 12 · agachamento calcanhar elevado 15 · panturrilha + halter 5 kg 10 · abd. supra 5 kg 16 ↔ reverso 10 |
 
 ## 8. Peso e medidas
 
 | Data | Peso | Cintura | Obs. |
 |---|---|---|---|
 | 28/09 | 66,0 kg | 72 cm | única pesagem até agora. **Pedir a pesagem toda manhã, ao acordar, antes de comer** |
+| ~nov (relatado em 02/12) | **≈ 68 kg** | — | a balança dele estragou; "a última vez que pesei, estava com 68" (data incerta). ≈ +2 kg em ~9 semanas (≈ +0,22 kg/semana): dentro da meta |
 
 ## 9. Pendências
 
 - [x] Divisão nova aprovada (03/11): fila de 12 sessões; escadas da rosca martelo e do tríceps coice criadas.
-- [ ] Pesagem e cintura (não há dados desde 28/09). Pedir sempre: ao acordar, antes de comer.
+- [ ] A balança dele estragou (último peso relatado: ≈ 68 kg). Quando arrumar ou comprar outra, voltar a pesar ao acordar. Cintura: medir com fita.
 - [ ] Remedir peito e ombros com a fita dando a volta completa.
 - [x] Jejum retirado do plano (24/11).
