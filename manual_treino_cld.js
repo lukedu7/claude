@@ -103,7 +103,7 @@ const EX = {
   panturrilha: { nome: 'Panturrilha unilateral', onde: 'panturrilha',
     posicao: 'Livro grosso no chão, num piso sem tapete, perto da parede. Só a parte da frente do pé de trabalho na borda do livro, calcanhar no ar. A outra perna dobrada para trás, sem tocar o chão. Joelho de trabalho esticado, sem forçar.',
     pegada: 'Halter de 5 kg na mão do mesmo lado da perna que trabalha; a outra mão na parede só para equilíbrio. Troca o halter de mão ao trocar de perna.',
-    execucao: 'Desce em 2 s até o calcanhar ficar bem abaixo da borda e segura 1 s embaixo. Sobe em 1 s o mais alto possível e segura 1 s em cima.',
+    execucao: 'Desce em 2 s até o calcanhar ficar bem abaixo da borda e segura 2 s embaixo. Sobe em 1 s o mais alto possível e segura 1 s em cima.',
     respiracao: 'Expira subindo, inspira descendo.',
     erros: 'Quicar embaixo; fazer pela metade; dobrar o joelho para ajudar; puxar o corpo com a mão da parede.' },
   stiff: { nome: 'Stiff unilateral', onde: 'parte de trás da coxa e glúteo',
@@ -126,16 +126,16 @@ const EX = {
     erros: 'Passo curto; joelho da frente indo para dentro; tronco caindo para a frente.' },
   abd_supra: { nome: 'Abdominal supra', onde: 'abdômen (parte de cima)',
     posicao: 'Deitado, joelhos dobrados, pés no chão na largura do quadril. Queixo um pouco recolhido (um punho de distância do peito).',
-    pegada: 'Halter de 5 kg abraçado no peito, braços cruzados sobre ele.',
+    pegada: 'Halter de 5 kg abraçado no peito, braços cruzados sobre ele (não é mão na orelha: com o halter fica mais pesado).',
     execucao: 'Sobe em 1 s enrolando a coluna e tirando as escápulas do chão; a lombar continua no chão. Segura 1 s em cima apertando o abdômen e desce em 2 s.',
     respiracao: 'Expira subindo (solta todo o ar), inspira descendo.',
     erros: 'Puxar o pescoço; subir o tronco inteiro (vira flexão de quadril); pés saindo do chão; jogar o tronco.' },
   abd_reverso: { nome: 'Abdominal reverso', onde: 'abdômen (parte de baixo)',
     posicao: 'Deitado, mãos espalmadas no chão ao lado do quadril. Joelhos dobrados a 90° no ar: coxas em pé, canelas paralelas ao chão.',
     pegada: 'Mãos espalmadas no chão só para estabilizar, sem empurrar.',
-    execucao: 'Sobe em 1 s enrolando o quadril: tira o bumbum do chão e leva os joelhos em direção ao peito. Desce em 2 s até o bumbum voltar ao chão, sem deixar as pernas caírem.',
+    execucao: 'Sobe em 1 s enrolando o quadril: tira o bumbum do chão e leva os joelhos em direção ao peito. Desce em 2 s até o bumbum voltar ao chão, sem deixar as pernas caírem. A lombar fica colada no chão o tempo todo (umbigo puxado para o chão); se ela descolar, desce só até onde ela continua colada.',
     respiracao: 'Expira subindo, inspira descendo.',
-    erros: 'Balançar as pernas para dar impulso; bater o quadril no chão; empurrar o chão com as mãos.' },
+    erros: 'Balançar as pernas para dar impulso; bater o quadril no chão; empurrar o chão com as mãos; deixar a lombar arquear na descida (é quando ela incomoda).' },
   prancha_lat: { nome: 'Prancha lateral', onde: 'lateral do abdômen (oblíquos)',
     posicao: 'Deitado de lado, apoio no cotovelo (exatamente embaixo do ombro), pés empilhados.',
     pegada: 'A mão de cima na cintura.',
@@ -171,26 +171,26 @@ const SESSOES = [
       { ex: 'coice', reps: 12, carga: '5 kg', lados: true, entreLados: '—' } ] },
   ] },
   { id: 'perA', nome: 'Pernas A', dur: '~35 min', aq: 'pernas', blocos: [
-    { voltas: 3, descanso: '90 s', final: '2 min', itens: [ { ex: 'bulgaro', reps: 10, lados: true, entreLados: '30 s' } ] },
-    { voltas: 3, descanso: '75 s', final: '90 s', itens: [ { ex: 'agach_calc', reps: 15, carga: '5 kg' } ] },
-    { voltas: 3, descanso: '60 s', final: '90 s', itens: [ { ex: 'panturrilha', reps: 10, carga: '5 kg', lados: true, entreLados: '—' } ] },
+    { voltas: 3, descanso: '90 s', final: '2 min', itens: [ { ex: 'bulgaro', reps: 11, lados: true, entreLados: '30 s' } ] },
+    { voltas: 3, descanso: '75 s', final: '90 s', itens: [ { ex: 'agach_calc', reps: 16, carga: '5 kg' } ] },
+    { voltas: 3, descanso: '60 s', final: '90 s', itens: [ { ex: 'panturrilha', reps: 12, carga: '5 kg · pausa 2 s embaixo', lados: true, entreLados: '—' } ] },
     { voltas: 3, descanso: '60 s', final: 'fim → shake', itens: [
       { ex: 'abd_supra', reps: 16, carga: '5 kg' },
-      { ex: 'abd_reverso', reps: 10 } ] },
+      { ex: 'abd_reverso', reps: 11 } ] },
   ] },
   { id: 'perB', nome: 'Pernas B', dur: '~35 min', aq: 'pernas', blocos: [
-    { voltas: 3, descanso: '75 s', final: '90 s', itens: [ { ex: 'stiff', reps: 12, carga: '5 kg', lados: true, entreLados: '30 s' } ] },
+    { voltas: 3, descanso: '75 s', final: '90 s', itens: [ { ex: 'stiff', reps: 13, carga: '5 kg', lados: true, entreLados: '30 s' } ] },
     { voltas: 3, descanso: '75 s', final: '90 s', itens: [ { ex: 'pelvica', reps: 11, lados: true, entreLados: '20 s' } ] },
     { voltas: 3, descanso: '90 s', final: '90 s', itens: [ { ex: 'afundo', reps: 10, carga: '5 kg', lados: true, entreLados: '—' } ] },
     { voltas: 3, descanso: '60 s', final: 'fim → shake', itens: [
       { ex: 'prancha_lat', reps: '30 s', lados: true, entreLados: '—' },
-      { ex: 'abd_reverso', reps: 10 } ] },
+      { ex: 'abd_reverso', reps: 11 } ] },
   ] },
 ];
 
 // ---------- semana de transição (temporária: sai do manual quando acabar) ----------
 const TRANSICAO = { titulo: 'Semana de transição (02/12 a 04/12)', nota: 'Semana de transição (02/12 a 04/12), só esta semana. A divisão nova (seção 1) começa na segunda 07/12 com o Superior A.', sessoes: [
-  { id: 'tr1', nome: 'qua 02/12 · Pernas + abdômen (misto)', dur: '~35 min', aq: 'pernas', blocos: [
+  { id: 'tr1', nome: 'qua 02/12 · Pernas + abdômen (misto) · feito', dur: '~35 min', aq: 'pernas', blocos: [
     { voltas: 3, descanso: '90 s', final: '2 min', itens: [ { ex: 'bulgaro', reps: 10, lados: true, entreLados: '30 s' } ] },
     { voltas: 3, descanso: '75 s', final: '90 s', itens: [ { ex: 'stiff', reps: 12, carga: '5 kg', lados: true, entreLados: '30 s' } ] },
     { voltas: 3, descanso: '75 s', final: '90 s', itens: [ { ex: 'agach_calc', reps: 15, carga: '5 kg' } ] },
