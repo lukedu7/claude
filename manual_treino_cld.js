@@ -198,6 +198,7 @@ const TRANSICAO = { titulo: 'Semana de transição (02/12 a 04/12)', nota: 'Sema
     { voltas: 3, descanso: '60 s', final: 'fim → shake', itens: [
       { ex: 'abd_supra', reps: 16, carga: '5 kg' },
       { ex: 'abd_reverso', reps: 10 } ] },
+    { voltas: 2, descanso: '60 s', final: 'fim (extra, pedido dele)', itens: [ { ex: 'prancha_lat', reps: '30 s', lados: true, entreLados: '30 s' } ] },
   ] },
   { id: 'tr2', nome: 'qui 03/12 · Peito e costas + elevação lateral', dur: '~45 min', aq: 'superior', blocos: [
     { voltas: 4, descanso: '90 s', final: '2 min', itens: [
