@@ -111,8 +111,10 @@ Com 2,5×/semana o volume semanal já é alto, por isso cada sessão fica enxuta
 |---|---|---|
 | ter 01/12 | ✅ PC + braços + elevação lateral | Bloco final |
 | qua 02/12 | **PE + abdômen** | reentrada de perna (joga bola e anda: perna não está destreinada) |
-| qui 03/12 | **OB** (ombros + braços) | desenvolvimento · elevação lateral 5 kg · crucifixo inverso · rosca martelo ↔ coice |
-| sex 04/12 | **PC** | peito + costas (sem braço direto: o braço já entrou na ter e na qui) |
+| qui 03/12 | **PC + elevação lateral** | 48h depois do PC de terça (ele pediu: mais frequência pro peito) |
+| sex 04/12 | **OB** (ombros + braços) | desenvolvimento · crucifixo inverso · rosca alternada ↔ francês · rosca martelo ↔ coice |
+
+**Proposta para a partir de 07/12 (aguardando o ok dele):** ele prefere **menos dias e treinos mais longos**, com ~48h entre os estímulos. Formato: **3 treinos de superior completo por semana** (seg, qua e sex, ~60–70 min: peito, costas, ombro e braço em todos, alternando os exercícios A/B). Cada músculo de cima treina **3×/semana**. **Perna + abdômen** fica num 4º dia curto (ter ou sáb, ~35 min).
 
 **Flexão diária (combinado em 22/11):** nos dias **sem PC** e que **não sejam véspera de PC**: **2 séries de 5 flexões no chão**, descendo em 2 s, com 1 min entre as séries, a qualquer hora. Fica bem longe da falha (é treino de técnica e de volume leve). Quando a meta de flexão do PC chegar a 12, passa para 2 × 6.
 
