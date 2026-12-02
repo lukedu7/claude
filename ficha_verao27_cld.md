@@ -141,7 +141,7 @@ Com 2,5×/semana o volume semanal já é alto, por isso cada sessão fica enxuta
 Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou 0–1) ou se **sobrou muito** (5 ou mais).
 
 1. **Bateu a meta e não foi no limite:** +1 rep por série na próxima (em tempo, +5 s).
-2. **Foi no limite:** repete as mesmas reps.
+2. **Foi no limite:** repete as mesmas reps (em tempo, "no limite" = sobrou 3 s ou menos).
 3. **Sobrou muito (5+):** sobe um nível (ou a carga) na próxima, com reps no piso da faixa.
 4. **Fez o topo da faixa em todas as séries:** sobe um nível, reps no piso.
 5. **Todas as séries abaixo do piso − 2:** desce um nível, reps no piso.
@@ -195,7 +195,7 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 |---|---|---|---|
 | **Abdominal supra** | 0 sem peso, pausa 2 s · **1 halter 5 kg no peito** · 2 mochila 8 kg · 3 mochila 12 kg (10–20) | 02/12: 16/16/16 **sem peso, mãos na orelha** (não viu que era com halter); na 3ª, bom aperto no abdômen, sem falha | **halter 5 kg no peito, 16/16/16** |
 | **Abdominal reverso** | 0 dead bug (8–12) · **1 joelhos a 90°** · 2 pernas quase estendidas · 3 + descida 4 s (10–15) | 02/12: 10/10/10, tranquilo; sentiu um pouco a lombar, sem dor | **11/11/11**, lombar colada no chão na descida |
-| **Prancha lateral** | 0 joelhos · **1 pés empilhados** · 2 pé de cima elevado (20–40 s) | 30/09: 25 s por lado | **30 s por lado** |
+| **Prancha lateral** | 0 joelhos · **1 pés empilhados** · 2 pé de cima elevado (20–40 s) | 02/12 (extra): 2 × 30 s por lado, sobrou ~3 s (quase no limite) | **30 s por lado** (repete; no Pernas B são 3 voltas) |
 
 ### Pernas (manutenção)
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
@@ -228,7 +228,7 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 | 26/11 | — | não treinou |
 | 27/11 | PC + braços em casa | **feito, "muito bom"**: flexão 10/10/10 (meta 9; no limite, daria 11) · serrote 18×3 · crucifixo 17×3 · curvada com pausa 10×3 (ainda pouco) · rosca 13×3 (dá pra aumentar) · tríceps testa 14×3 (pega pouco: trocado pelo francês unilateral) |
 | 01/12 | PC + braços (+ elevação lateral) | **feito**: flexão 11/11/11/9 · serrote 19×4 · crucifixo 18×3 · curvada 14×3 · rosca 14×4 · francês unilateral dir. 10/10/9/8, esq. 10/10/10/9 · elevação lateral **5 kg** 15/8/7. Shake turbinado: ele gostou |
-| 02/12 | PE + abdômen (reentrada de perna; perna sem treino desde 02/10) | ✅ tudo feito, sem falha. Búlgaro 10×3 (1ª mais difícil) · stiff 5 kg 12×3 (gostou, longe da falha) · agachamento calcanhar elevado 5 kg 15×3 (o mais difícil) · panturrilha + 5 kg 10×3 (sobrou muito → sobe nível) · abd. supra 16×3 **sem peso, mãos na orelha** ↔ reverso 10×3 (sentiu um pouco a lombar, sem dor) |
+| 02/12 | PE + abdômen (reentrada de perna; perna sem treino desde 02/10) | ✅ tudo feito, sem falha. Búlgaro 10×3 (1ª mais difícil) · stiff 5 kg 12×3 (gostou, longe da falha) · agachamento calcanhar elevado 5 kg 15×3 (o mais difícil) · panturrilha + 5 kg 10×3 (sobrou muito → sobe nível) · abd. supra 16×3 **sem peso, mãos na orelha** ↔ reverso 10×3 (sentiu um pouco a lombar, sem dor) · extra: prancha lateral 2 × 30 s por lado (sobrou ~3 s) |
 
 ## 8. Peso e medidas
 
