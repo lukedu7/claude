@@ -4,7 +4,7 @@
 > **Como usar:** leia esta ficha antes de orientar. Depois de cada relato (treino, comida, peso), atualize as seções 6 a 8 e faça commit e push.
 > O diário completo, com tudo o que foi dito, fica em `migracao_verao27_cld.md`.
 
-Última atualização: **02/12/2026, semana ter–sex**
+Última atualização: **10/12/2026**
 
 ---
 
@@ -117,14 +117,21 @@ Com 2,5×/semana o volume semanal já é alto, por isso cada sessão fica enxuta
 
 **Sessão leve** (retorno ou cansaço acumulado): mesmo nível, **metade das séries** (arredonda pra cima), reps no **piso da faixa**. Ela não serve de referência para a progressão.
 
-**Agenda prevista** (semana de 30/11; ele avisou que vai treinar ter, qua, qui e sex):
+**Agenda prevista** (atualizada em 10/12; a divisão nova estreia na sex 11/12 e depois segue o calendário de semanas par/ímpar):
 
 | Data | Sessão | Obs. |
 |---|---|---|
 | ter 01/12 | ✅ PC + braços + elevação lateral | Bloco final |
 | qua 02/12 | ✅ PE + abdômen (misto) | reentrada de perna (joga bola e anda: perna não está destreinada) |
-| qui 03/12 | **PC + elevação lateral** | 48h depois do PC de terça (ele pediu: mais frequência pro peito) |
-| sex 04/12 | **OB** (ombros + braços) | desenvolvimento · crucifixo inverso · rosca alternada ↔ francês · rosca martelo ↔ coice |
+| qui 03/12 | ❌ PC + elevação lateral | não treinou |
+| sex 04/12 | ❌ OB | não treinou |
+| 07/12–10/12 | ❌ 1ª semana da divisão nova | não treinou (8 dias parado depois do 02/12) |
+| sex 11/12 | **Superior A** | estreia da divisão nova. 10 dias sem superior (menos de 2 semanas, então metas normais) |
+| seg 14/12 | Superior B | semana par |
+| ter 15/12 | Pernas A | |
+| qua 16/12 | Superior A | |
+| qui 17/12 | Pernas B | |
+| sex 18/12 | Superior B | |
 
 **Proposta para a partir de 07/12 (aguardando o ok dele), versão 2:** ele sugeriu alternar **superior completo** e **pernas + abdômen**, todo dia. Formato **superior/inferior alternado, 5 dias:** seg Sup A · ter Pernas + abdômen · qua Sup B · qui Pernas + abdômen · sex Sup A; na semana seguinte inverte A/B. Superior **3×/semana** com 48h (~60–70 min), pernas + abdômen **2×/semana** com 48h (~35–40 min). Sábado e domingo livres (célula/culto).
 
@@ -229,6 +236,7 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 | 27/11 | PC + braços em casa | **feito, "muito bom"**: flexão 10/10/10 (meta 9; no limite, daria 11) · serrote 18×3 · crucifixo 17×3 · curvada com pausa 10×3 (ainda pouco) · rosca 13×3 (dá pra aumentar) · tríceps testa 14×3 (pega pouco: trocado pelo francês unilateral) |
 | 01/12 | PC + braços (+ elevação lateral) | **feito**: flexão 11/11/11/9 · serrote 19×4 · crucifixo 18×3 · curvada 14×3 · rosca 14×4 · francês unilateral dir. 10/10/9/8, esq. 10/10/10/9 · elevação lateral **5 kg** 15/8/7. Shake turbinado: ele gostou |
 | 02/12 | PE + abdômen (reentrada de perna; perna sem treino desde 02/10) | ✅ tudo feito, sem falha. Búlgaro 10×3 (1ª mais difícil) · stiff 5 kg 12×3 (gostou, longe da falha) · agachamento calcanhar elevado 5 kg 15×3 (o mais difícil) · panturrilha + 5 kg 10×3 (sobrou muito → sobe nível) · abd. supra 16×3 **sem peso, mãos na orelha** ↔ reverso 10×3 (sentiu um pouco a lombar, sem dor) · extra: prancha lateral 2 × 30 s por lado (sobrou ~3 s) |
+| 03/12–10/12 | — | **Sem treino** (8 dias; a semana de transição e a 1ª semana da divisão nova não aconteceram) |
 
 ## 8. Peso e medidas
 
@@ -244,4 +252,5 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 - [ ] Remedir peito e ombros com a fita dando a volta completa.
 - [x] Jejum retirado do plano (24/11).
 - [x] Manual de treino em PDF criado (02/12).
+- [ ] Combinado de 24/11: ficou 8 dias sem treinar de novo (03/12–10/12). Perguntado em 10/12 se quer o plano com menos dias por semana.
 - [ ] Propostas de 02/12, aguardando o ok dele: (1) abdominal supra com 5 kg também no Pernas B (3 voltas: prancha lateral ↔ reverso ↔ supra); (2) no Superior B, trocar a flexão pausada pela flexão com os pés no sofá (peito de cima + frente do ombro), 8×3 (estimativa).

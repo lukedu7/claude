@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
 
-const ATUALIZADO = '02/12/2026';
+const ATUALIZADO = '10/12/2026';
 const DIR = __dirname;
 
 // ---------- fichas técnicas ----------
@@ -272,7 +272,7 @@ const tabela = (head, rows, cls) => `<table class="${cls || ''}"><thead><tr>${he
 const blocoSessao = (S, titulo) => `<div class="sessao"><h2>${titulo}</h2>
 <h3>Resumo</h3>${tabela(['Exercício', 'Séries × repetições', 'Descanso'], resumo(S))}
 <h3>Sequência exata</h3>${tabela(['#', 'Exercício', 'Reps', 'Depois'], sequencia(S), 'seq')}</div>`;
-const temTransicao = TRANSICAO && TRANSICAO.sessoes.length > 0;
+const temTransicao = false; // semana de transição encerrada (10/12); os dados ficam acima só como histórico
 const nFichas = 4 + SESSOES.length + (temTransicao ? 1 : 0);
 
 const usados = []; [...SESSOES, ...(temTransicao ? TRANSICAO.sessoes : [])].forEach(S => S.blocos.forEach(B => B.itens.forEach(it => { if (!usados.includes(it.ex)) usados.push(it.ex); })));
