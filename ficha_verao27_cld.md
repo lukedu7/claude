@@ -125,8 +125,9 @@ Com 2,5×/semana o volume semanal já é alto, por isso cada sessão fica enxuta
 | qua 02/12 | ✅ PE + abdômen (misto) | reentrada de perna (joga bola e anda: perna não está destreinada) |
 | qui 03/12 | ❌ PC + elevação lateral | não treinou |
 | sex 04/12 | ❌ OB | não treinou |
-| 07/12–10/12 | ❌ 1ª semana da divisão nova | não treinou (8 dias parado depois do 02/12) |
-| sex 11/12 | **Superior A** | estreia da divisão nova. 10 dias sem superior (menos de 2 semanas, então metas normais) |
+| 07/12–09/12 | ❌ 1ª semana da divisão nova | não treinou (7 dias parado depois do 02/12) |
+| qui 10/12 | **Superior A** | estreia da divisão nova. 9 dias sem superior (menos de 2 semanas, então metas normais) |
+| sex 11/12 | Pernas B (sugestão) | posterior e glúteo; o Pernas A já vem na ter 15/12 |
 | seg 14/12 | Superior B | semana par |
 | ter 15/12 | Pernas A | |
 | qua 16/12 | Superior A | |
@@ -167,14 +168,14 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 ### Peito
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
-| **Flexão** | 0 mãos na mesa · 1 mãos no sofá · **2 no chão** · 3 chão + pausa 2 s embaixo · 4 pés na cadeira · 5 pés na cadeira, descida 3 s + pausa 2 s · 6 pés na cadeira + mochila 8 kg · 7 + mochila 12 kg (6–15) | 01/12: chão 11/11/11/**9** (a 4ª série caiu) | **chão 11/11/11/10** |
+| **Flexão** | 0 mãos na mesa · 1 mãos no sofá · **2 no chão** · 3 chão + pausa 2 s embaixo · 4 pés na cadeira · 5 pés na cadeira, descida 3 s + pausa 2 s · 6 pés na cadeira + mochila 8 kg · 7 + mochila 12 kg (6–15) | 10/12: chão 11/11/11/10, quase falha (sobrou ~1 = limite), sem falhar. A 4ª subiu de 9 para 10 | **chão 11/11/11/10** (repete: foi no limite) |
 | **Crucifixo no chão 5 kg** | **0 descida 3 s** · 1 + pausa 2 s embaixo · 2 "1 e ½" (12–20; nível 2: 10–15) | 01/12: 18/18/18, mais difícil, sem falha | **19/19/19** |
 | **Flexão pausada** (Sup B; 2 s parado embaixo, peito a 3 cm do chão) | variação própria, chão + pausa 2 s (6–15) | — (estreia em 09/12) | **8/8/8** (estimativa: a normal está em 11) |
 
 ### Costas
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
-| **Remada serrote 5 kg** (descida 3 s + 1 s no topo) | **0 serrote** (12–20) · 1 invertida na mesa, joelhos dobrados · 2 pernas estendidas · 3 pés na cadeira · 4 + pausa 2 s (6–15) | 01/12: 19×4 por braço, a última com esforço, sem falha | **20×4** (topo da faixa). Com 20×4 sem limite: sobe de nível |
+| **Remada serrote 5 kg** (descida 3 s + 1 s no topo) | **0 serrote** (12–20) · 1 invertida na mesa, joelhos dobrados · 2 pernas estendidas · 3 pés na cadeira · 4 + pausa 2 s (6–15) | 10/12: 20×4 por braço (topo), quase falha, sem falhar | **20×4** (repete: topo, mas no limite). Com 20×4 sem limite: sobe de nível |
 | **Remada curvada** (2 halteres de 5 kg; na escada, "mochila") | **0 mochila 8 kg/halteres, descida 3 s** · 1 + pausa 1 s · 2 mochila 12 kg · 3 + pausa (10–15) | 01/12: com pausa, 14/14/14 | **15/15/15** (topo). Depois: mochila de 12 kg |
 | **Remada serrote pausada** (Sup B; 2 s parado no topo) | variação própria, 5 kg (12–20) | — (estreia em 09/12) | **15/15/15** por braço (estimativa: a normal está em 19–20) |
 | **Crucifixo inverso 3 kg** (posterior de ombro e costas altas) | **0 3 kg** · 1 3 kg descida 3 s + pausa (12–20) · 2 5 kg · 3 5 kg + pausa (8–15) | 01/10: 16/16 | **17/17** |
@@ -236,7 +237,8 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 | 27/11 | PC + braços em casa | **feito, "muito bom"**: flexão 10/10/10 (meta 9; no limite, daria 11) · serrote 18×3 · crucifixo 17×3 · curvada com pausa 10×3 (ainda pouco) · rosca 13×3 (dá pra aumentar) · tríceps testa 14×3 (pega pouco: trocado pelo francês unilateral) |
 | 01/12 | PC + braços (+ elevação lateral) | **feito**: flexão 11/11/11/9 · serrote 19×4 · crucifixo 18×3 · curvada 14×3 · rosca 14×4 · francês unilateral dir. 10/10/9/8, esq. 10/10/10/9 · elevação lateral **5 kg** 15/8/7. Shake turbinado: ele gostou |
 | 02/12 | PE + abdômen (reentrada de perna; perna sem treino desde 02/10) | ✅ tudo feito, sem falha. Búlgaro 10×3 (1ª mais difícil) · stiff 5 kg 12×3 (gostou, longe da falha) · agachamento calcanhar elevado 5 kg 15×3 (o mais difícil) · panturrilha + 5 kg 10×3 (sobrou muito → sobe nível) · abd. supra 16×3 **sem peso, mãos na orelha** ↔ reverso 10×3 (sentiu um pouco a lombar, sem dor) · extra: prancha lateral 2 × 30 s por lado (sobrou ~3 s) |
-| 03/12–10/12 | — | **Sem treino** (8 dias; a semana de transição e a 1ª semana da divisão nova não aconteceram) |
+| 03/12–09/12 | — | **Sem treino** (7 dias; a semana de transição e a 1ª semana da divisão nova não aconteceram) |
+| 10/12 | Superior A (estreia da divisão nova) | bloco 1: flexão 11/11/11/10 (quase falha, sem falhar; a 4ª subiu de 9 para 10) · serrote 5 kg 20×4 (quase falha, sem falhar). Resto: aguardando o relato |
 
 ## 8. Peso e medidas
 
@@ -252,5 +254,5 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 - [ ] Remedir peito e ombros com a fita dando a volta completa.
 - [x] Jejum retirado do plano (24/11).
 - [x] Manual de treino em PDF criado (02/12).
-- [ ] Combinado de 24/11: ficou 8 dias sem treinar de novo (03/12–10/12). Perguntado em 10/12 se quer o plano com menos dias por semana.
+- [ ] Combinado de 24/11: ficou 7 dias sem treinar de novo (03/12–09/12). Perguntado em 10/12 se quer o plano com menos dias por semana.
 - [ ] Propostas de 02/12, aguardando o ok dele: (1) abdominal supra com 5 kg também no Pernas B (3 voltas: prancha lateral ↔ reverso ↔ supra); (2) no Superior B, trocar a flexão pausada pela flexão com os pés no sofá (peito de cima + frente do ombro), 8×3 (estimativa).
