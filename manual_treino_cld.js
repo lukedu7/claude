@@ -222,6 +222,7 @@ const TRANSICAO = { titulo: 'Semana de transição (02/12 a 04/12)', nota: 'Sema
 ] };
 
 const AQ = {
+  abdomen: '30 polichinelos · 10 abdominais supra sem peso, devagar',
   superior: '30 polichinelos · 10 círculos de braço para a frente e 10 para trás · 10 flexões com as mãos na mesa · 5 remadas leves com cada braço',
   pernas: '30 polichinelos · 10 agachamentos sem peso · 10 balanços de perna para cada lado · 5 búlgaros por perna com a mão na parede',
 };
@@ -273,9 +274,20 @@ const blocoSessao = (S, titulo) => `<div class="sessao"><h2>${titulo}</h2>
 <h3>Resumo</h3>${tabela(['Exercício', 'Séries × repetições', 'Descanso'], resumo(S))}
 <h3>Sequência exata</h3>${tabela(['#', 'Exercício', 'Reps', 'Depois'], sequencia(S), 'seq')}</div>`;
 const temTransicao = false; // semana de transição encerrada (10/12); os dados ficam acima só como histórico
-const nFichas = 4 + SESSOES.length + (temTransicao ? 1 : 0);
+// ---------- sessões avulsas (fora da divisão; saem do manual quando passarem) ----------
+const AVULSA = { nota: 'Sessão fora da divisão, feita no lugar de um treino. Sai do manual quando passar.', sessoes: [
+  { id: 'av1', nome: 'sex 11/12 · Só abdômen + flexão diária (no lugar do Pernas B)', dur: '~15 min', aq: 'abdomen', blocos: [
+    { voltas: 2, descanso: '60 s', final: '60 s', itens: [ { ex: 'flexao', reps: 5 } ] },
+    { voltas: 3, descanso: '60 s', final: 'fim → shake', itens: [
+      { ex: 'abd_supra', reps: 16, carga: '5 kg' },
+      { ex: 'abd_reverso', reps: 11 },
+      { ex: 'prancha_lat', reps: '30 s', lados: true, entreLados: '—' } ] },
+  ] },
+] };
+const temAvulsa = AVULSA.sessoes.length > 0;
+const nFichas = 4 + SESSOES.length + (temTransicao ? 1 : 0) + (temAvulsa ? 1 : 0);
 
-const usados = []; [...SESSOES, ...(temTransicao ? TRANSICAO.sessoes : [])].forEach(S => S.blocos.forEach(B => B.itens.forEach(it => { if (!usados.includes(it.ex)) usados.push(it.ex); })));
+const usados = []; [...SESSOES, ...(temTransicao ? TRANSICAO.sessoes : []), ...(temAvulsa ? AVULSA.sessoes : [])].forEach(S => S.blocos.forEach(B => B.itens.forEach(it => { if (!usados.includes(it.ex)) usados.push(it.ex); })));
 
 const html = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Manual de Treino · Verão 27</title>
 <style>
@@ -334,6 +346,9 @@ ${SESSOES.map((S, i) => blocoSessao(S, `${4 + i}. ${esc(S.nome)} (${esc(S.dur)})
 
 ${temTransicao ? TRANSICAO.sessoes.map((S, i) => blocoSessao(S, `${4 + SESSOES.length}.${i + 1} Transição · ${esc(S.nome)} (${esc(S.dur)})`)
   .replace('</h2>', `</h2><div class="nota">${esc(TRANSICAO.nota)}</div>`)).join('') : ''}
+
+${temAvulsa ? AVULSA.sessoes.map((S, i) => blocoSessao(S, `${4 + SESSOES.length + (temTransicao ? 1 : 0)}.${i + 1} Avulsa · ${esc(S.nome)} (${esc(S.dur)})`)
+  .replace('</h2>', `</h2><div class="nota">${esc(AVULSA.nota)}</div>`)).join('') : ''}
 
 <div class="sessao"><h2>${nFichas}. Como fazer cada exercício</h2>
 <div class="nota">Cada ficha: posição · pegada · execução · respiração · erros comuns · onde sente.</div>

@@ -127,7 +127,7 @@ Com 2,5×/semana o volume semanal já é alto, por isso cada sessão fica enxuta
 | sex 04/12 | ❌ OB | não treinou |
 | 07/12–09/12 | ❌ 1ª semana da divisão nova | não treinou (7 dias parado depois do 02/12) |
 | qui 10/12 | **Superior A** | estreia da divisão nova. 9 dias sem superior (menos de 2 semanas, então metas normais) |
-| sex 11/12 | Pernas B (sugestão) | posterior e glúteo; o Pernas A já vem na ter 15/12 |
+| sex 11/12 | **Só abdômen + flexão diária** (opção dele, no lugar do Pernas B) | perguntou se podia pular a perna: pode, porque perna é manutenção e tem 2× na semana de 14/12. Supra 5 kg 16 → reverso 11 → prancha lateral 30 s por lado, 3 voltas |
 | seg 14/12 | Superior B | semana par |
 | ter 15/12 | Pernas A | |
 | qua 16/12 | Superior A | |
