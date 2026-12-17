@@ -130,9 +130,9 @@ Com 2,5×/semana o volume semanal já é alto, por isso cada sessão fica enxuta
 | sex 11/12 | **Só abdômen + flexão diária** (opção dele, no lugar do Pernas B) | perguntou se podia pular a perna: pode, porque perna é manutenção e tem 2× na semana de 14/12. Supra 5 kg 16 → reverso 11 → prancha lateral 30 s por lado, 3 voltas |
 | 11/12–16/12 | ? | **sem relato** (não sei se fez o abdômen de 11/12 nem algo na semana de 14/12) |
 | qui 17/12 | **Superior A + abdômen** (supra 5 kg 16 ↔ reverso 11, 3 voltas, 60 s, no fim) | ele preferiu o A em vez do B e pediu um abdominal junto. Metas normais (7 dias desde o último superior). Daqui pra frente o A/B **alterna pelo último feito** |
-| sex 18/12 | Pernas A (sugestão) | 48 h antes do próximo superior |
+| sex 18/12 e sáb 19/12 | sem treino (ele avisou) | por isso o abdômen foi junto do Sup A de 17/12. Flexão diária 2×5 continua valendo |
 | seg 21/12 | Superior B | começa a fase **Festas** (3 séries, sobrar 3); 1ª vez do Sup B |
-| ter 22/12 | Pernas B | |
+| ter 22/12 | Pernas B | perna sem treino desde 02/12 (20 dias): decidir no dia entre sessão leve e reentrada (ele joga bola e anda) |
 | qua 23/12 | Superior A | |
 | qui 24/12 e sex 25/12 | livre (Natal) | se quiser treinar, Pernas A na qui ou Sup B na sex |
 
@@ -257,5 +257,7 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 - [ ] Remedir peito e ombros com a fita dando a volta completa.
 - [x] Jejum retirado do plano (24/11).
 - [x] Manual de treino em PDF criado (02/12).
+- [ ] **21/12: aplicar a fase Festas no PDF e nas metas** (blocos de 4 voltas → 3; sobrar 3) e tirar a avulsa de 17/12 do manual.
+- [x] Abdômen junto do Sup A: só em 17/12, porque ele não treina mais na semana (não fica fixo).
 - [ ] Combinado de 24/11: ficou 7 dias sem treinar de novo (03/12–09/12). Perguntado em 10/12 se quer o plano com menos dias por semana.
 - [ ] Propostas de 02/12, aguardando o ok dele: (1) abdominal supra com 5 kg também no Pernas B (3 voltas: prancha lateral ↔ reverso ↔ supra); (2) no Superior B, trocar a flexão pausada pela flexão com os pés no sofá (peito de cima + frente do ombro), 8×3 (estimativa).
