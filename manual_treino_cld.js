@@ -284,7 +284,18 @@ const AVULSA = { nota: 'Sessão fora da divisão, feita no lugar de um treino. S
       { ex: 'prancha_lat', reps: '30 s', lados: true, entreLados: '—' } ] },
   ] },
 ] };
-const temAvulsa = false; // a avulsa de 11/12 já passou (17/12); os dados ficam acima só como histórico
+// 17/12: Superior A + abdômen no fim (pedido dele). A avulsa de 11/12 fica só no histórico do git.
+const supA = SESSOES.find(x => x.id === 'supA');
+AVULSA.sessoes = [
+  { id: 'av2', nome: 'qui 17/12 · Superior A + abdômen', dur: '~67 min', aq: 'superior', blocos: [
+    ...supA.blocos.slice(0, -1),
+    { ...supA.blocos[supA.blocos.length - 1], final: '60 s' },
+    { voltas: 3, descanso: '60 s', final: 'fim → shake', itens: [
+      { ex: 'abd_supra', reps: 16, carga: '5 kg' },
+      { ex: 'abd_reverso', reps: 11 } ] },
+  ] },
+];
+const temAvulsa = AVULSA.sessoes.length > 0;
 const nFichas = 4 + SESSOES.length + (temTransicao ? 1 : 0) + (temAvulsa ? 1 : 0);
 
 const usados = []; [...SESSOES, ...(temTransicao ? TRANSICAO.sessoes : []), ...(temAvulsa ? AVULSA.sessoes : [])].forEach(S => S.blocos.forEach(B => B.itens.forEach(it => { if (!usados.includes(it.ex)) usados.push(it.ex); })));

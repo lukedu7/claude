@@ -129,7 +129,7 @@ Com 2,5×/semana o volume semanal já é alto, por isso cada sessão fica enxuta
 | qui 10/12 | **Superior A** | estreia da divisão nova. 9 dias sem superior (menos de 2 semanas, então metas normais) |
 | sex 11/12 | **Só abdômen + flexão diária** (opção dele, no lugar do Pernas B) | perguntou se podia pular a perna: pode, porque perna é manutenção e tem 2× na semana de 14/12. Supra 5 kg 16 → reverso 11 → prancha lateral 30 s por lado, 3 voltas |
 | 11/12–16/12 | ? | **sem relato** (não sei se fez o abdômen de 11/12 nem algo na semana de 14/12) |
-| qui 17/12 | **Superior A** | ele preferiu o A em vez do B. Metas normais (7 dias desde o último superior). Daqui pra frente o A/B **alterna pelo último feito** |
+| qui 17/12 | **Superior A + abdômen** (supra 5 kg 16 ↔ reverso 11, 3 voltas, 60 s, no fim) | ele preferiu o A em vez do B e pediu um abdominal junto. Metas normais (7 dias desde o último superior). Daqui pra frente o A/B **alterna pelo último feito** |
 | sex 18/12 | Pernas A (sugestão) | 48 h antes do próximo superior |
 | seg 21/12 | Superior B | começa a fase **Festas** (3 séries, sobrar 3); 1ª vez do Sup B |
 | ter 22/12 | Pernas B | |
