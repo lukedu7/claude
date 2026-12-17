@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
 
-const ATUALIZADO = '10/12/2026';
+const ATUALIZADO = '17/12/2026';
 const DIR = __dirname;
 
 // ---------- fichas técnicas ----------
@@ -284,7 +284,7 @@ const AVULSA = { nota: 'Sessão fora da divisão, feita no lugar de um treino. S
       { ex: 'prancha_lat', reps: '30 s', lados: true, entreLados: '—' } ] },
   ] },
 ] };
-const temAvulsa = AVULSA.sessoes.length > 0;
+const temAvulsa = false; // a avulsa de 11/12 já passou (17/12); os dados ficam acima só como histórico
 const nFichas = 4 + SESSOES.length + (temTransicao ? 1 : 0) + (temAvulsa ? 1 : 0);
 
 const usados = []; [...SESSOES, ...(temTransicao ? TRANSICAO.sessoes : []), ...(temAvulsa ? AVULSA.sessoes : [])].forEach(S => S.blocos.forEach(B => B.itens.forEach(it => { if (!usados.includes(it.ex)) usados.push(it.ex); })));

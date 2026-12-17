@@ -4,7 +4,7 @@
 > **Como usar:** leia esta ficha antes de orientar. Depois de cada relato (treino, comida, peso), atualize as seções 6 a 8 e faça commit e push.
 > O diário completo, com tudo o que foi dito, fica em `migracao_verao27_cld.md`.
 
-Última atualização: **10/12/2026**
+Última atualização: **17/12/2026**
 
 ---
 
@@ -128,11 +128,13 @@ Com 2,5×/semana o volume semanal já é alto, por isso cada sessão fica enxuta
 | 07/12–09/12 | ❌ 1ª semana da divisão nova | não treinou (7 dias parado depois do 02/12) |
 | qui 10/12 | **Superior A** | estreia da divisão nova. 9 dias sem superior (menos de 2 semanas, então metas normais) |
 | sex 11/12 | **Só abdômen + flexão diária** (opção dele, no lugar do Pernas B) | perguntou se podia pular a perna: pode, porque perna é manutenção e tem 2× na semana de 14/12. Supra 5 kg 16 → reverso 11 → prancha lateral 30 s por lado, 3 voltas |
-| seg 14/12 | Superior B | semana par |
-| ter 15/12 | Pernas A | |
-| qua 16/12 | Superior A | |
-| qui 17/12 | Pernas B | |
-| sex 18/12 | Superior B | |
+| 11/12–16/12 | ? | **sem relato** (não sei se fez o abdômen de 11/12 nem algo na semana de 14/12) |
+| qui 17/12 | **Superior B** | 1ª vez do Sup B. Último superior registrado: Sup A de 10/12 (7 dias, menos de 2 semanas, então metas normais) |
+| sex 18/12 | Pernas A (sugestão) | 48 h antes do próximo superior |
+| seg 21/12 | Superior A | semana ímpar; começa a fase **Festas** (3 séries, sobrar 3) |
+| ter 22/12 | Pernas B | |
+| qua 23/12 | Superior B | |
+| qui 24/12 e sex 25/12 | livre (Natal) | se quiser treinar, Pernas A na qui ou Sup A na sex |
 
 **Proposta para a partir de 07/12 (aguardando o ok dele), versão 2:** ele sugeriu alternar **superior completo** e **pernas + abdômen**, todo dia. Formato **superior/inferior alternado, 5 dias:** seg Sup A · ter Pernas + abdômen · qua Sup B · qui Pernas + abdômen · sex Sup A; na semana seguinte inverte A/B. Superior **3×/semana** com 48h (~60–70 min), pernas + abdômen **2×/semana** com 48h (~35–40 min). Sábado e domingo livres (célula/culto).
 
@@ -239,6 +241,7 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 | 02/12 | PE + abdômen (reentrada de perna; perna sem treino desde 02/10) | ✅ tudo feito, sem falha. Búlgaro 10×3 (1ª mais difícil) · stiff 5 kg 12×3 (gostou, longe da falha) · agachamento calcanhar elevado 5 kg 15×3 (o mais difícil) · panturrilha + 5 kg 10×3 (sobrou muito → sobe nível) · abd. supra 16×3 **sem peso, mãos na orelha** ↔ reverso 10×3 (sentiu um pouco a lombar, sem dor) · extra: prancha lateral 2 × 30 s por lado (sobrou ~3 s) |
 | 03/12–09/12 | — | **Sem treino** (7 dias; a semana de transição e a 1ª semana da divisão nova não aconteceram) |
 | 10/12 | Superior A (estreia da divisão nova) | bloco 1: flexão 11/11/11/10 (quase falha, sem falhar; a 4ª subiu de 9 para 10) · serrote 5 kg 20×4 (quase falha, sem falhar). Resto: aguardando o relato |
+| 11/12–16/12 | — | sem relato |
 
 ## 8. Peso e medidas
 
