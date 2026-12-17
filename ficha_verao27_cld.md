@@ -129,12 +129,12 @@ Com 2,5×/semana o volume semanal já é alto, por isso cada sessão fica enxuta
 | qui 10/12 | **Superior A** | estreia da divisão nova. 9 dias sem superior (menos de 2 semanas, então metas normais) |
 | sex 11/12 | **Só abdômen + flexão diária** (opção dele, no lugar do Pernas B) | perguntou se podia pular a perna: pode, porque perna é manutenção e tem 2× na semana de 14/12. Supra 5 kg 16 → reverso 11 → prancha lateral 30 s por lado, 3 voltas |
 | 11/12–16/12 | ? | **sem relato** (não sei se fez o abdômen de 11/12 nem algo na semana de 14/12) |
-| qui 17/12 | **Superior B** | 1ª vez do Sup B. Último superior registrado: Sup A de 10/12 (7 dias, menos de 2 semanas, então metas normais) |
+| qui 17/12 | **Superior A** | ele preferiu o A em vez do B. Metas normais (7 dias desde o último superior). Daqui pra frente o A/B **alterna pelo último feito** |
 | sex 18/12 | Pernas A (sugestão) | 48 h antes do próximo superior |
-| seg 21/12 | Superior A | semana ímpar; começa a fase **Festas** (3 séries, sobrar 3) |
+| seg 21/12 | Superior B | começa a fase **Festas** (3 séries, sobrar 3); 1ª vez do Sup B |
 | ter 22/12 | Pernas B | |
-| qua 23/12 | Superior B | |
-| qui 24/12 e sex 25/12 | livre (Natal) | se quiser treinar, Pernas A na qui ou Sup A na sex |
+| qua 23/12 | Superior A | |
+| qui 24/12 e sex 25/12 | livre (Natal) | se quiser treinar, Pernas A na qui ou Sup B na sex |
 
 **Proposta para a partir de 07/12 (aguardando o ok dele), versão 2:** ele sugeriu alternar **superior completo** e **pernas + abdômen**, todo dia. Formato **superior/inferior alternado, 5 dias:** seg Sup A · ter Pernas + abdômen · qua Sup B · qui Pernas + abdômen · sex Sup A; na semana seguinte inverte A/B. Superior **3×/semana** com 48h (~60–70 min), pernas + abdômen **2×/semana** com 48h (~35–40 min). Sábado e domingo livres (célula/culto).
 
