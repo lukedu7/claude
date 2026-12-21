@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
 
-const ATUALIZADO = '17/12/2026';
+const ATUALIZADO = '21/12/2026';
 const DIR = __dirname;
 
 // ---------- fichas técnicas ----------
@@ -148,19 +148,19 @@ const EX = {
 // bloco: { voltas, itens:[{ex, reps (número, texto ou array por volta), carga, lados, entreLados}], descanso, final }
 const SESSOES = [
   { id: 'supA', nome: 'Superior A', dur: '~60 min', aq: 'superior', blocos: [
-    { voltas: 4, descanso: '90 s', final: '2 min', itens: [
-      { ex: 'flexao', reps: [11, 11, 11, 10] },
+    { voltas: 3, descanso: '90 s', final: '2 min', itens: [
+      { ex: 'flexao', reps: 11 },
       { ex: 'serrote', reps: 20, carga: '5 kg', lados: true, entreLados: '—' } ] },
     { voltas: 3, descanso: '90 s', final: '2 min', itens: [
       { ex: 'crucifixo', reps: 19, carga: '5 kg' },
       { ex: 'curvada', reps: 15, carga: '2 × 5 kg' } ] },
     { voltas: 3, descanso: '90 s', final: '90 s', itens: [ { ex: 'elev_lateral', reps: 10, carga: '5 kg' } ] },
-    { voltas: 4, descanso: '60 s', final: 'fim → shake', itens: [
+    { voltas: 3, descanso: '60 s', final: 'fim → shake', itens: [
       { ex: 'rosca_alt', reps: '15 cada braço', carga: '5 kg' },
       { ex: 'frances', reps: 10, carga: '5 kg', lados: true, entreLados: '—' } ] },
   ] },
   { id: 'supB', nome: 'Superior B', dur: '~60 min', aq: 'superior', blocos: [
-    { voltas: 4, descanso: '90 s', final: '2 min', itens: [ { ex: 'desenvolvimento', reps: 10, carga: '5 kg' } ] },
+    { voltas: 3, descanso: '90 s', final: '2 min', itens: [ { ex: 'desenvolvimento', reps: 10, carga: '5 kg' } ] },
     { voltas: 3, descanso: '90 s', final: '2 min', itens: [
       { ex: 'flexao_pausa', reps: 8 },
       { ex: 'serrote_pausa', reps: 15, carga: '5 kg', lados: true, entreLados: '—' } ] },
@@ -295,7 +295,7 @@ AVULSA.sessoes = [
       { ex: 'abd_reverso', reps: 11 } ] },
   ] },
 ];
-const temAvulsa = AVULSA.sessoes.length > 0;
+const temAvulsa = false; // a avulsa de 17/12 já passou (21/12); os dados ficam acima só como histórico
 const nFichas = 4 + SESSOES.length + (temTransicao ? 1 : 0) + (temAvulsa ? 1 : 0);
 
 const usados = []; [...SESSOES, ...(temTransicao ? TRANSICAO.sessoes : []), ...(temAvulsa ? AVULSA.sessoes : [])].forEach(S => S.blocos.forEach(B => B.itens.forEach(it => { if (!usados.includes(it.ex)) usados.push(it.ex); })));
@@ -332,7 +332,7 @@ ${tabela(['Semana', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb/Dom'], [
   ['Ímpar (07/12, 21/12…)', 'Superior A', 'Pernas A', 'Superior B', 'Pernas B', 'Superior A', 'livre'],
   ['Par (14/12, 28/12…)', 'Superior B', 'Pernas A', 'Superior A', 'Pernas B', 'Superior B', 'livre']])}
 <ul>
-<li><span class="k">Sobrar 2:</span> termine cada série sentindo que faria mais 2 repetições.</li>
+<li><span class="k">Sobrar 3 (fase Festas, 21/12 a 03/01):</span> termine cada série sentindo que faria mais 3 repetições. Todos os exercícios com 3 séries.</li>
 <li><span class="k">↔ (par):</span> faz um exercício e vai direto para o outro; o descanso vem depois do par.</li>
 <li><span class="k">Unilateral:</span> começa sempre pelo lado esquerdo.</li>
 <li><span class="k">Respiração (regra geral):</span> solta o ar no esforço, puxa o ar na volta. Nunca prende a série inteira.</li>
@@ -372,6 +372,9 @@ ${usados.map(k => { const e = EX[k]; return `<div class="card"><h3>${esc(e.nome)
 <p><span class="k">Onde sente:</span> ${esc(e.onde)}</p></div>`; }).join('')}</div>
 </body></html>`;
 
+module.exports = { EX, SESSOES, AQ, sequencia, resumo, ATUALIZADO };
+
+if (require.main === module) {
 fs.writeFileSync(path.join(DIR, 'manual_treino_cld.html'), html);
 (async () => {
   const b = await chromium.launch();
@@ -384,3 +387,4 @@ fs.writeFileSync(path.join(DIR, 'manual_treino_cld.html'), html);
   await b.close();
   console.log('ok: manual_treino_cld.html + manual_treino_cld.pdf');
 })();
+}

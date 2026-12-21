@@ -6,7 +6,8 @@ Repositório pessoal do Lucas. O projeto ativo é o **Projeto Verão 27**: bulk 
 1. **Leia `ficha_verao27_cld.md`.** É a fonte da verdade: perfil, regras fixas, dieta com quantidades, a fila de treinos, as regras de progressão, a escada, o último registro e a próxima meta de cada exercício, o histórico, o peso e as pendências.
 2. Se precisar de contexto antigo (o que ele disse, por quê), consulte `migracao_verao27_cld.md`, que é o diário cronológico.
 3. A técnica de cada exercício (posição, pegada, execução, respiração, erros) e as tabelas das sessões estão em `manual_treino_cld.pdf` (gerado por `manual_treino_cld.js`).
-4. O app (artifact "Projeto Verão 27") foi **aposentado em 03/11/2026**. Não manter nem republicar; os dados antigos estão na pasta `verao27_cld/`.
+4. `plano_completo_cld.md` é o plano inteiro num arquivo só, para ele passar a outro assistente. É gerado por `plano_completo_cld.js` (as sessões e as fichas vêm do `manual_treino_cld.js`; o resto é resumo da ficha, escrito no próprio script). Se ele pedir de novo, atualize o texto do script com a ficha e rode `NODE_PATH=$(npm root -g) node plano_completo_cld.js`.
+5. O app (artifact "Projeto Verão 27") foi **aposentado em 03/11/2026**. Não manter nem republicar; os dados antigos estão na pasta `verao27_cld/`.
 
 ## Depois de cada relato (treino, comida, peso, medidas)
 - Atualize a ficha:

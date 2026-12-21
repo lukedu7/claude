@@ -4,7 +4,7 @@
 > **Como usar:** leia esta ficha antes de orientar. Depois de cada relato (treino, comida, peso), atualize as seções 6 a 8 e faça commit e push.
 > O diário completo, com tudo o que foi dito, fica em `migracao_verao27_cld.md`.
 
-Última atualização: **17/12/2026**
+Última atualização: **21/12/2026** (começa a fase Festas)
 
 ---
 
@@ -76,13 +76,13 @@ Ele quer crescer, prefere treinos mais longos e propôs alternar superior comple
 - Ele joga bola de vez em quando: se jogar de manhã num dia de pernas, a perna desse dia fica leve (só abdômen + panturrilha).
 
 **Superior A** (peito e costas na horizontal, braço principal)
-1. Flexão ↔ remada serrote: **4 voltas** (90 s depois do par)
+1. Flexão ↔ remada serrote: **3 voltas na fase Festas** (eram 4 no bloco final) (90 s depois do par)
 2. Crucifixo no chão ↔ remada curvada com pausa: 3 voltas (90 s)
 3. Elevação lateral 5 kg: 3 séries (90 s)
-4. Rosca alternada ↔ tríceps francês unilateral: **4 voltas** (60 s)
+4. Rosca alternada ↔ tríceps francês unilateral: **3 voltas na fase Festas** (eram 4 no bloco final) (60 s)
 
 **Superior B** (ombro e variações)
-1. Desenvolvimento sentado 5 kg: **4 séries** (90 s)
+1. Desenvolvimento sentado 5 kg: **3 séries na fase Festas** (eram 4 no bloco final) (90 s)
 2. Flexão pausada (2 s embaixo) ↔ remada serrote pausada (2 s no topo): 3 voltas (90 s)
 3. Crucifixo inverso 3 kg: 3 séries (60 s)
 4. Elevação lateral 5 kg: 3 séries (90 s)
@@ -170,31 +170,31 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 ### Peito
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
-| **Flexão** | 0 mãos na mesa · 1 mãos no sofá · **2 no chão** · 3 chão + pausa 2 s embaixo · 4 pés na cadeira · 5 pés na cadeira, descida 3 s + pausa 2 s · 6 pés na cadeira + mochila 8 kg · 7 + mochila 12 kg (6–15) | 10/12: chão 11/11/11/10, quase falha (sobrou ~1 = limite), sem falhar. A 4ª subiu de 9 para 10 | **chão 11/11/11/10** (repete: foi no limite) |
+| **Flexão** | 0 mãos na mesa · 1 mãos no sofá · **2 no chão** · 3 chão + pausa 2 s embaixo · 4 pés na cadeira · 5 pés na cadeira, descida 3 s + pausa 2 s · 6 pés na cadeira + mochila 8 kg · 7 + mochila 12 kg (6–15) | 10/12: chão 11/11/11/10, quase falha (sobrou ~1 = limite), sem falhar. A 4ª subiu de 9 para 10 | **chão 11 × 3** (repete: foi no limite; fase Festas = 3 séries) |
 | **Crucifixo no chão 5 kg** | **0 descida 3 s** · 1 + pausa 2 s embaixo · 2 "1 e ½" (12–20; nível 2: 10–15) | 01/12: 18/18/18, mais difícil, sem falha | **19/19/19** |
 | **Flexão pausada** (Sup B; 2 s parado embaixo, peito a 3 cm do chão) | variação própria, chão + pausa 2 s (6–15) | — (estreia em 09/12) | **8/8/8** (estimativa: a normal está em 11) |
 
 ### Costas
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
-| **Remada serrote 5 kg** (descida 3 s + 1 s no topo) | **0 serrote** (12–20) · 1 invertida na mesa, joelhos dobrados · 2 pernas estendidas · 3 pés na cadeira · 4 + pausa 2 s (6–15) | 10/12: 20×4 por braço (topo), quase falha, sem falhar | **20×4** (repete: topo, mas no limite). Com 20×4 sem limite: sobe de nível |
+| **Remada serrote 5 kg** (descida 3 s + 1 s no topo) | **0 serrote** (12–20) · 1 invertida na mesa, joelhos dobrados · 2 pernas estendidas · 3 pés na cadeira · 4 + pausa 2 s (6–15) | 10/12: 20×4 por braço (topo), quase falha, sem falhar | **20 × 3** (repete: topo, mas no limite; fase Festas). Com 20 sem limite: sobe de nível |
 | **Remada curvada** (2 halteres de 5 kg; na escada, "mochila") | **0 mochila 8 kg/halteres, descida 3 s** · 1 + pausa 1 s · 2 mochila 12 kg · 3 + pausa (10–15) | 01/12: com pausa, 14/14/14 | **15/15/15** (topo). Depois: mochila de 12 kg |
 | **Remada serrote pausada** (Sup B; 2 s parado no topo) | variação própria, 5 kg (12–20) | — (estreia em 09/12) | **15/15/15** por braço (estimativa: a normal está em 19–20) |
-| **Crucifixo inverso 3 kg** (posterior de ombro e costas altas) | **0 3 kg** · 1 3 kg descida 3 s + pausa (12–20) · 2 5 kg · 3 5 kg + pausa (8–15) | 01/10: 16/16 | **17/17** |
+| **Crucifixo inverso 3 kg** (posterior de ombro e costas altas) | **0 3 kg** · 1 3 kg descida 3 s + pausa (12–20) · 2 5 kg · 3 5 kg + pausa (8–15) | 01/10: 16/16 | **15 × 3** (reentrada, decisão de 25/11) |
 
 ### Ombros
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
-| **Desenvolvimento sentado 5 kg** (entrou no lugar do pike, que ele não conseguia fazer certo) | **0 5 kg descida 3 s** · 1 + pausa 1 s embaixo · 2 Arnold · 3 Arnold + pausa (8–15) | 07/10: 12/12, **no limite** | **12/12** |
+| **Desenvolvimento sentado 5 kg** (entrou no lugar do pike, que ele não conseguia fazer certo) | **0 5 kg descida 3 s** · 1 + pausa 1 s embaixo · 2 Arnold · 3 Arnold + pausa (8–15) | 07/10: 12/12, **no limite** | **10 × 3** (reentrada, decisão de 25/11; fase Festas) |
 | **Elevação lateral** | **0 3 kg** · 1 3 kg descida 3 s + pausa (15–20) · 2 5 kg · 3 5 kg descida 3 s · 4 + pausa · 5 unilateral inclinado (8–15) | 01/12: feita **com 5 kg** (nível 2, não 3 kg): 15 (muito forçado) / 8 / 7, com 60 s de descanso | **5 kg, 10/10/10, com 90 s de descanso** |
 
 ### Braços
 | Exercício | Escada (faixa) | Último registro | Próxima meta normal |
 |---|---|---|---|
-| **Rosca alternada 5 kg** | **0 5 kg** · 1 descida 3 s + pausa · 2 concentrada pausa 2 s · 3 + descida 3 s (10–15) | 01/12: 14×4, a última mais difícil, sem falha | **15×4** (topo). Depois: descida 3 s + pausa 1 s embaixo |
-| **Tríceps** | **0 testa no chão, 5 kg com as 2 mãos** (12–20) · 1 5 kg unilateral sentado · 2 unilateral descida 4 s (10–15) · 3 diamante no sofá · 4 diamante no chão (6–15) | 01/12 (estreia, nível 1: francês unilateral sentado 5 kg): dir. 10/10/9/8 · esq. 10/10/10/9 | **francês unilateral 10×4 por braço** (repete até fechar) |
-| **Rosca martelo 5 kg** (nova) | **0 5 kg** · 1 5 kg descida 3 s · 2 5 kg descida 3 s + pausa 1 s no topo · 3 cruzada (atravessando o peito), descida 3 s (10–15) | — (1ª vez) | **12/12** (na semana leve, 10/10) |
-| **Tríceps coice 5 kg** (novo) | **0 5 kg, mão e joelho apoiados no sofá** · 1 + pausa 1 s com o braço esticado · 2 + descida 3 s e pausa 1 s · 3 em pé inclinado, sem apoio, descida 3 s (10–15) | — (1ª vez) | **12/12** (na semana leve, 10/10) |
+| **Rosca alternada 5 kg** | **0 5 kg** · 1 descida 3 s + pausa · 2 concentrada pausa 2 s · 3 + descida 3 s (10–15) | 01/12: 14×4, a última mais difícil, sem falha | **15 × 3** (topo; fase Festas). Depois: descida 3 s + pausa 1 s embaixo |
+| **Tríceps** | **0 testa no chão, 5 kg com as 2 mãos** (12–20) · 1 5 kg unilateral sentado · 2 unilateral descida 4 s (10–15) · 3 diamante no sofá · 4 diamante no chão (6–15) | 01/12 (estreia, nível 1: francês unilateral sentado 5 kg): dir. 10/10/9/8 · esq. 10/10/10/9 | **francês unilateral 10 × 3 por braço** (fase Festas) |
+| **Rosca martelo 5 kg** (nova) | **0 5 kg** · 1 5 kg descida 3 s · 2 5 kg descida 3 s + pausa 1 s no topo · 3 cruzada (atravessando o peito), descida 3 s (10–15) | — (1ª vez) | **12 × 3** |
+| **Tríceps coice 5 kg** (novo) | **0 5 kg, mão e joelho apoiados no sofá** · 1 + pausa 1 s com o braço esticado · 2 + descida 3 s e pausa 1 s · 3 em pé inclinado, sem apoio, descida 3 s (10–15) | — (1ª vez) | **12 × 3** |
 
 **Técnica dos novos:**
 - **Rosca martelo:** palmas viradas uma para a outra o tempo todo; cotovelo colado; sobe até o antebraço ficar quase vertical; desce em 2 s.
@@ -242,6 +242,7 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 | 03/12–09/12 | — | **Sem treino** (7 dias; a semana de transição e a 1ª semana da divisão nova não aconteceram) |
 | 10/12 | Superior A (estreia da divisão nova) | bloco 1: flexão 11/11/11/10 (quase falha, sem falhar; a 4ª subiu de 9 para 10) · serrote 5 kg 20×4 (quase falha, sem falhar). Resto: aguardando o relato |
 | 11/12–16/12 | — | sem relato |
+| 17/12 | Superior A + abdômen | sem relato dos números |
 
 ## 8. Peso e medidas
 
@@ -257,7 +258,8 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 - [ ] Remedir peito e ombros com a fita dando a volta completa.
 - [x] Jejum retirado do plano (24/11).
 - [x] Manual de treino em PDF criado (02/12).
-- [ ] **21/12: aplicar a fase Festas no PDF e nas metas** (blocos de 4 voltas → 3; sobrar 3) e tirar a avulsa de 17/12 do manual.
+- [x] Fase Festas aplicada em 21/12 no PDF e nas metas (tudo com 3 séries, sobrar 3); avulsa de 17/12 fora do manual.
+- [x] `plano_completo_cld.md` criado em 21/12 (gerado por `plano_completo_cld.js`) para ele passar a outro assistente ("Muse").
 - [x] Abdômen junto do Sup A: só em 17/12, porque ele não treina mais na semana (não fica fixo).
 - [ ] Combinado de 24/11: ficou 7 dias sem treinar de novo (03/12–09/12). Perguntado em 10/12 se quer o plano com menos dias por semana.
 - [ ] Propostas de 02/12, aguardando o ok dele: (1) abdominal supra com 5 kg também no Pernas B (3 voltas: prancha lateral ↔ reverso ↔ supra); (2) no Superior B, trocar a flexão pausada pela flexão com os pés no sofá (peito de cima + frente do ombro), 8×3 (estimativa).
