@@ -253,7 +253,7 @@ Em cada exercício, ele relata as reps feitas e diz se foi **no limite** (sobrou
 ## 9. Pendências
 
 - [x] Divisão nova aprovada (03/11): fila de 12 sessões; escadas da rosca martelo e do tríceps coice criadas.
-- [ ] **Pele (23/12):** crise de espinhas no corpo todo; a mãe acha que é a pasta de amendoim do shake. Avaliação: pasta de amendoim e creatina sem evidência; se o shake pesar, os suspeitos são o açúcar/mel (carga glicêmica) e o leite (650 ml/dia). Calor e suor do verão também contam. Proposto (aguardando o ok): teste de 4 semanas com o shake sem açúcar e sem mel (+1 banana e +10 g de aveia, mesmas calorias) + cuidados com suor e roupa; se não melhorar, o próximo teste é o leite. Dermatologista se doer, coçar, tiver caroço ou não melhorar em 4–6 semanas.
+- [ ] **Pele (23/12):** crise de espinhas no corpo todo; a mãe acha que é a pasta de amendoim do shake. Avaliação: pasta de amendoim e creatina sem evidência; se o shake pesar, os suspeitos são o açúcar/mel (carga glicêmica) e o leite (650 ml/dia). Calor e suor do verão também contam. **Ele preferiu manter o shake normal (23/12).** Proposto e recusado: teste de 4 semanas com o shake sem açúcar e sem mel (+1 banana e +10 g de aveia, mesmas calorias) + cuidados com suor e roupa; se não melhorar, o próximo teste é o leite. Dermatologista se doer, coçar, tiver caroço ou não melhorar em 4–6 semanas.
 - [ ] A balança dele estragou (último peso relatado: ≈ 68 kg). Quando arrumar ou comprar outra, voltar a pesar ao acordar. Cintura: medir com fita.
 - [ ] Remedir peito e ombros com a fita dando a volta completa.
 - [x] Jejum retirado do plano (24/11).
