@@ -136,6 +136,8 @@ Com 2,5×/semana o volume semanal já é alto, por isso cada sessão fica enxuta
 | depois | Pernas B → Superior A → Pernas A → Superior B | um por dia, na ordem; Natal (24 e 25) livre se ele quiser. Perna sem treino desde 02/12: decidir no dia entre leve e reentrada |
 | 24/12–28/12 | ? | sem relato (o Sup B de 23/12 também não teve relato) |
 | ter 29/12 | **Superior A modo pump** (pedido dele: Ano Novo na praia) | começa pelo **serrote** (ele disse que abrir com flexão desanima); descansos 60 s / 45 s; última série de cada exercício até sobrar 1; circuito no fim: rosca 12 → elevação lateral 3 kg 15 → flexão com as mãos no sofá 12, 2 voltas, 30 s. Metas = as últimas registradas |
+| qua 30/12 | Pernas B (opcional) | não usa o tronco; perna sem treino desde 02/12 → sessão leve |
+| qui 31/12 | só o **bloco 5 (circuito pump)**, 2 voltas, ~30 min antes da praia/foto | viaja para o Ano Novo |
 
 **Proposta para a partir de 07/12 (aguardando o ok dele), versão 2:** ele sugeriu alternar **superior completo** e **pernas + abdômen**, todo dia. Formato **superior/inferior alternado, 5 dias:** seg Sup A · ter Pernas + abdômen · qua Sup B · qui Pernas + abdômen · sex Sup A; na semana seguinte inverte A/B. Superior **3×/semana** com 48h (~60–70 min), pernas + abdômen **2×/semana** com 48h (~35–40 min). Sábado e domingo livres (célula/culto).
 
