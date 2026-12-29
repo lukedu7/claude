@@ -302,7 +302,7 @@ AVULSA.sessoes = [
   ] },
 ];
 // 29/12: Superior A no modo pump (antes do Ano Novo na praia). As avulsas de 11/12 e 17/12 ficam só no histórico do git.
-AVULSA.nota = 'Modo pump, antes do Ano Novo na praia: começa pelo serrote, descansos mais curtos, circuito no fim. Nas 2 primeiras séries de cada exercício sobra 3; na última, vai até sobrar 1. Sai do manual quando passar.';
+AVULSA.nota = 'Sessões avulsas da semana do Ano Novo. 29/12, modo pump: começa pelo serrote, descansos mais curtos, circuito no fim; nas 2 primeiras séries de cada exercício sobra 3, na última vai até sobrar 1. 30/12: sem perna e sem o que treinou no dia 29. Saem do manual quando passarem.';
 AVULSA.sessoes = [
   { id: 'av3', nome: 'ter 29/12 · Superior A modo pump', dur: '~50 min', aq: 'superior', blocos: [
     { voltas: 3, descanso: '60 s', final: '90 s', itens: [
@@ -319,6 +319,13 @@ AVULSA.sessoes = [
       { ex: 'rosca_alt', reps: '12 cada braço', carga: '5 kg' },
       { ex: 'elev_lateral', reps: 15, carga: '3 kg' },
       { ex: 'flexao_sofa', reps: 12 } ] },
+  ] },
+  { id: 'av4', nome: 'qua 30/12 · Abdômen + crucifixo inverso (sem perna)', dur: '~20 min', aq: 'abdomen', blocos: [
+    { voltas: 3, descanso: '60 s', final: '60 s', itens: [ { ex: 'cruc_inverso', reps: 15, carga: '3 kg' } ] },
+    { voltas: 3, descanso: '60 s', final: 'fim → shake', itens: [
+      { ex: 'abd_supra', reps: 16, carga: '5 kg' },
+      { ex: 'abd_reverso', reps: 11 },
+      { ex: 'prancha_lat', reps: '30 s', lados: true, entreLados: '—' } ] },
   ] },
 ];
 const temAvulsa = AVULSA.sessoes.length > 0;
