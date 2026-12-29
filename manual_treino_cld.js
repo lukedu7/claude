@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
 
-const ATUALIZADO = '21/12/2026';
+const ATUALIZADO = '29/12/2026';
 const DIR = __dirname;
 
 // ---------- fichas técnicas ----------
@@ -22,6 +22,12 @@ const EX = {
     execucao: 'Desce em 2 s, PARA 2 s embaixo com o peito a 3 cm do chão e sobe empurrando o chão.',
     respiracao: 'Inspira descendo, segura o abdômen firme na pausa (sem prender o ar a série toda) e expira subindo.',
     erros: 'Encostar o peito no chão na pausa; deixar o quadril cair durante a pausa.' },
+  flexao_sofa: { nome: 'Flexão com as mãos no sofá', onde: 'peito, frente do ombro, tríceps (mais leve que a do chão)',
+    posicao: 'Sofá encostado na parede, para não escorregar. Mãos na borda do assento, um pouco mais abertas que os ombros. Corpo reto da cabeça ao calcanhar, abdômen e glúteo contraídos.',
+    pegada: 'Palma inteira apoiada na borda do assento.',
+    execucao: 'Desce em 2 s até o peito quase encostar na borda, cotovelos a 45° do corpo. Sobe em 1 s empurrando o sofá para longe.',
+    respiracao: 'Inspira descendo, expira subindo.',
+    erros: 'Quadril caindo; descer só até a metade; sofá solto, que escorrega.' },
   serrote: { nome: 'Remada serrote', onde: 'costas (dorsal), parte de trás do ombro, bíceps',
     posicao: 'Mão e joelho do mesmo lado no sofá, o outro pé no chão um pouco afastado. Costas retas e paralelas ao chão, olhar para o chão. Monte igual dos dois lados.',
     pegada: 'Halter na mão livre, palma virada para o corpo, braço pendurado e esticado.',
@@ -295,7 +301,27 @@ AVULSA.sessoes = [
       { ex: 'abd_reverso', reps: 11 } ] },
   ] },
 ];
-const temAvulsa = false; // a avulsa de 17/12 já passou (21/12); os dados ficam acima só como histórico
+// 29/12: Superior A no modo pump (antes do Ano Novo na praia). As avulsas de 11/12 e 17/12 ficam só no histórico do git.
+AVULSA.nota = 'Modo pump, antes do Ano Novo na praia: começa pelo serrote, descansos mais curtos, circuito no fim. Nas 2 primeiras séries de cada exercício sobra 3; na última, vai até sobrar 1. Sai do manual quando passar.';
+AVULSA.sessoes = [
+  { id: 'av3', nome: 'ter 29/12 · Superior A modo pump', dur: '~50 min', aq: 'superior', blocos: [
+    { voltas: 3, descanso: '60 s', final: '90 s', itens: [
+      { ex: 'serrote', reps: 20, carga: '5 kg', lados: true, entreLados: '—' },
+      { ex: 'flexao', reps: 11 } ] },
+    { voltas: 3, descanso: '60 s', final: '90 s', itens: [
+      { ex: 'crucifixo', reps: 19, carga: '5 kg' },
+      { ex: 'curvada', reps: 15, carga: '2 × 5 kg' } ] },
+    { voltas: 3, descanso: '60 s', final: '60 s', itens: [ { ex: 'elev_lateral', reps: 10, carga: '5 kg' } ] },
+    { voltas: 3, descanso: '45 s', final: '60 s', itens: [
+      { ex: 'rosca_alt', reps: '15 cada braço', carga: '5 kg' },
+      { ex: 'frances', reps: 10, carga: '5 kg', lados: true, entreLados: '—' } ] },
+    { voltas: 2, descanso: '30 s', final: 'fim → shake', itens: [
+      { ex: 'rosca_alt', reps: '12 cada braço', carga: '5 kg' },
+      { ex: 'elev_lateral', reps: 15, carga: '3 kg' },
+      { ex: 'flexao_sofa', reps: 12 } ] },
+  ] },
+];
+const temAvulsa = AVULSA.sessoes.length > 0;
 const nFichas = 4 + SESSOES.length + (temTransicao ? 1 : 0) + (temAvulsa ? 1 : 0);
 
 const usados = []; [...SESSOES, ...(temTransicao ? TRANSICAO.sessoes : []), ...(temAvulsa ? AVULSA.sessoes : [])].forEach(S => S.blocos.forEach(B => B.itens.forEach(it => { if (!usados.includes(it.ex)) usados.push(it.ex); })));
